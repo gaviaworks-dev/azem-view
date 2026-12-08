@@ -1,0 +1,53 @@
+[
+  {
+    "id": "aralik-cakmak",
+    "ad": "Aralık hediyesi: 5.000 TL'ye çakmak bedava",
+    "aciklama": "5.000 TL ve üzeri alışverişe 50'li kutu çakmak hediye.",
+    "bas": "2026-12-01",
+    "bit": "2026-12-31",
+    "esik": 5000,
+    "hedef": "Tümü",
+    "hediyeAd": "Çakmak 50'li Kutu",
+    "ikon": "fire-flame-curved",
+    "deger": 275,
+    "urunId": "",
+    "stokLimit": 0,
+    "aktif": true,
+    "olusturan": "Mehmet Azem",
+    "guncel": "2026-11-28T07:00:00.000Z"
+  },
+  {
+    "id": "yilbasi-bayi",
+    "ad": "Yılbaşı bayi kampanyası",
+    "aciklama": "15.000 TL ve üzeri bayi siparişine 1 koli kağıt havlu hediye.",
+    "bas": "2026-12-15",
+    "bit": "2027-01-05",
+    "esik": 15000,
+    "hedef": "Ticari",
+    "hediyeAd": "Kağıt Havlu 12'li Koli",
+    "ikon": "toilet-paper",
+    "deger": 340,
+    "urunId": "",
+    "stokLimit": 0,
+    "aktif": true,
+    "olusturan": "Zeynep Satış",
+    "guncel": "2026-11-29T13:00:00.000Z"
+  },
+  {
+    "id": "kasim-temizlik",
+    "ad": "Kasım temizlik haftası",
+    "aciklama": "3.000 TL üzeri temizlik alışverişine bulaşık süngeri hediye.",
+    "bas": "2026-11-10",
+    "bit": "2026-11-30",
+    "esik": 3000,
+    "hedef": "Tümü",
+    "hediyeAd": "Bulaşık Süngeri 10'lu",
+    "ikon": "soap",
+    "deger": 60,
+    "urunId": "",
+    "stokLimit": 0,
+    "aktif": true,
+    "olusturan": "Mehmet Azem",
+    "guncel": "2026-11-06T06:00:00.000Z"
+  }
+]

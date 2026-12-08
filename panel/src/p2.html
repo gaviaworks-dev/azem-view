@@ -1,0 +1,61 @@
+<aside class="sa-menu" id="saMenu" aria-label="Ana menü">
+  <div class="sa-menu-head">
+    <a class="sa-logo" href="#/kontrol-paneli">
+      <span class="sa-logo-m">A</span>
+      <span class="sa-logo-t"><b>AZEM TOPTAN</b><span>Yönetim Paneli</span></span>
+    </a>
+  </div>
+  <nav class="sa-mnav" id="saNav"></nav>
+  <div class="sa-menu-foot">
+    <a class="sa-mlink" href="#" data-cikis><i class="fa-solid fa-right-from-bracket"></i><span>Çıkış</span></a>
+    <a class="sa-sig" href="https://gaviaworks.com" target="_blank" rel="noopener" title="Gavia Works"><img src="https://gaviaworks-dev.github.io/dadahaber-panel-prototip/assets/gavia-isaret.png" alt="Gavia Works" onerror="this.replaceWith(document.createTextNode('g'))"></a>
+  </div>
+</aside>
+<button class="sa-divider" id="saDivider" type="button" aria-controls="saMenu" aria-label="Menüyü daralt" title="Menüyü daralt / genişlet"><span class="sa-grip"><i class="fa-solid fa-chevron-left"></i></span></button>
+<div class="pnl-overlay" id="pnlOverlay"></div>
+
+<div class="pnl-shell">
+  <header class="pnl-top">
+    <button class="pnl-burger" id="pnlBurger" aria-label="Menüyü aç"><i class="fa-solid fa-bars"></i></button>
+    <div class="pnl-search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input id="gSearch" type="search" placeholder="Panelde ara: ürün, barkod, sipariş, cari…" autocomplete="off" aria-label="Panelde ara">
+      <kbd>⌘K</kbd>
+      <div class="pnl-sres" id="gSres" role="listbox"></div>
+    </div>
+    <div class="pnl-top-tools">
+      <div class="pnl-dd">
+        <button class="kb-rol-btn" id="rolBtn" title="Prototip rol değiştirici" aria-haspopup="true"><i class="fa-solid fa-masks-theater"></i><span class="kr-etk">Rol</span><span class="rl-t" id="rolAd">Yönetici</span></button>
+        <div class="pnl-menu" id="rolMenu"></div>
+      </div>
+      <a class="pnl-bell kb-site" href="https://gaviaworks-dev.github.io/azemtoptan/" target="_blank" rel="noopener" title="Siteyi görüntüle" aria-label="Siteyi görüntüle"><i class="fa-solid fa-globe"></i></a>
+      <div class="pnl-dd">
+        <button class="pnl-bell" id="bellBtn" aria-label="Bildirimler"><i class="fa-solid fa-bell"></i><span class="kb-bld-say" id="bellSay">0</span></button>
+        <div class="pnl-menu kb-bildirim" id="bellMenu"></div>
+      </div>
+      <div class="pnl-dd">
+        <button class="pnl-me" id="meBtn" aria-haspopup="true"><span class="pnl-av">MA</span><span class="pnl-me-t"><b>Mehmet Azem</b><span id="meRol">Yönetici</span></span><i class="fa-solid fa-chevron-down"></i></button>
+        <div class="pnl-menu" id="meMenu">
+          <button class="mi" data-profil><i class="fa-regular fa-user"></i> Profilim</button>
+          <a href="#/oturumlar" class="mi"><i class="fa-solid fa-laptop"></i> Aktif oturumlar</a>
+          <a href="https://gaviaworks-dev.github.io/azemtoptan/" target="_blank" rel="noopener" class="mi"><i class="fa-solid fa-globe"></i> Siteyi görüntüle</a>
+          <hr>
+          <button class="mi" data-cikis><i class="fa-solid fa-right-from-bracket"></i> Çıkış</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pnl-main" id="pnlMain" tabindex="-1"></main>
+
+  <footer class="pnl-foot">
+    <span>© 2027 Azem Toptan · Kurtuluş Cad. Şişli/İstanbul · Prototip veriler örnektir</span>
+    <a class="gw-imza" href="https://gaviaworks-dev.github.io/" target="_blank" rel="noopener">&lt;/&gt; Gavia Works</a>
+  </footer>
+</div>
+
+<div class="kb-perde" id="kbPerde"></div>
+<aside class="kb-cekmece" id="kbCekmece" role="dialog" aria-modal="true" aria-labelledby="kbCekBaslik"></aside>
+<div class="sa-modal-ov" id="saModalOv"><div class="sa-modal" id="saModal" role="alertdialog" aria-modal="true"></div></div>
+<div class="sa-toast-wrap" id="toastWrap" aria-live="polite"></div>
+<input type="file" id="csvInput" accept=".csv,text/csv" hidden>

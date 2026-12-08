@@ -1,0 +1,46 @@
+{
+  "siparisDurumlari": [
+    "Aktarım bekliyor",
+    "Kargocuya aktarıldı",
+    "Teslim alındı",
+    "Dağıtımda",
+    "Teslim edildi",
+    "Sorunlu / İade",
+    "İptal"
+  ],
+  "yolda": [
+    "Kargocuya aktarıldı",
+    "Teslim alındı",
+    "Dağıtımda"
+  ],
+  "hazirlik": [
+    "Bekliyor",
+    "Hazırlanıyor",
+    "Hazır"
+  ],
+  "teslimatlar": [
+    "Standart kargo",
+    "Mağazadan teslim al",
+    "Azem aracıyla teslim"
+  ],
+  "odemeler": [
+    "Kredi / banka kartı",
+    "Havale / EFT",
+    "Kapıda ödeme",
+    "Cari hesap (vadeli)"
+  ],
+  "iadeDurumlari": [
+    "Talep alındı",
+    "Onaylandı",
+    "Ürün teslim alındı",
+    "İade tamamlandı",
+    "Reddedildi"
+  ],
+  "iadeNedenleri": [
+    "Hasarlı ürün geldi",
+    "Yanlış ürün gönderildi",
+    "Son kullanma tarihi yakın / geçmiş",
+    "Eksik ürün",
+    "Vazgeçtim (ambalajı açılmamış)"
+  ]
+}

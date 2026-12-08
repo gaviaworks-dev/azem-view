@@ -1,0 +1,5031 @@
+[
+ {
+  "id": "black-burn-enerji-icecegi-1-lt",
+  "kod": "196100001278",
+  "sku": "AZ02-0001",
+  "ad": "Black Burn Enerji İçeceği 1 lt",
+  "marka": "BURN",
+  "kat": [
+   "k1",
+   "k2"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 51.19,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 614.25,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 1000,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 18,
+  "stok": 156,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 62.5,
+  "osfU": "adet",
+  "osfT": "2026-11-10",
+  "yeni": null,
+  "ozelSatis": {
+   "aktif": true,
+   "not": "Enerji içeceği: 18 yaşından küçüklere satılmaz, okul çevresinde satış yapılmaz. Yalnız Altın bayi grubuna açık.",
+   "gruplar": [
+    "g-altin"
+   ],
+   "musteriler": []
+  }
+ },
+ {
+  "id": "uludag-frutti-extra-limon-aromali-200-ml-24-adet",
+  "kod": "196100001824",
+  "sku": "AZ02-0002",
+  "ad": "Uludağ Frutti Extra Limon Aromalı 200 ml 24 Adet",
+  "marka": "ULUDAĞ",
+  "kat": [
+   "k1",
+   "k27"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 37.44,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 24,
+    "fiyat": 898.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 200,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 38,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 50.5,
+  "osfU": "adet",
+  "osfT": "2026-11-16",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "uludag-frutti-extra-orman-meyveli-200-ml-24-adet",
+  "kod": "196100001821",
+  "sku": "AZ02-0003",
+  "ad": "Uludağ Frutti Extra Orman Meyveli 200 ml 24 Adet",
+  "marka": "ULUDAĞ",
+  "kat": [
+   "k1",
+   "k27"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 37.44,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 24,
+    "fiyat": 898.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 1033.42,
+  "kdv": 10,
+  "gramaj": 200,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 7,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 48,
+  "osfU": "adet",
+  "osfT": "2026-11-13",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "icim-sut-1-lt-12-ad",
+  "kod": "196100000466",
+  "sku": "AZ02-0004",
+  "ad": "İçim Süt 1 lt 12 ad",
+  "marka": "İÇİM",
+  "kat": [
+   "k1",
+   "k28"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 73.94,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 12,
+    "fiyat": 887.25,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 1000,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 27,
+  "stok": 39,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 101,
+  "osfU": "adet",
+  "osfT": "2026-11-08",
+  "yeni": "2026-11-27",
+  "ozelSatis": null
+ },
+ {
+  "id": "jacobs-3u-1-arada-kahve-yumusak-icim-18-gr-40-adet",
+  "kod": "196100001311",
+  "sku": "AZ02-0005",
+  "ad": "Jacobs 3ü 1 Arada Kahve Yumuşak İçim 18 gr 40 Adet",
+  "marka": "JACOBS",
+  "kat": [
+   "k1",
+   "k21"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 12.23,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 40,
+    "fiyat": 489.13,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 18,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 16.5,
+  "osfU": "adet",
+  "osfT": "2026-12-05",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "lipton-bardak-ada-cayi-30-gr-20-adet",
+  "kod": "196100001800",
+  "sku": "AZ02-0006",
+  "ad": "Lipton Bardak Ada Çayı 30 gr 20 Adet",
+  "marka": "LİPTON",
+  "kat": [
+   "k1",
+   "k14"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 5.57,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 111.48,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 30,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 126,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 6.85,
+  "osfU": "adet",
+  "osfT": "2026-11-19",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "lipton-bardak-ihlamur-32-gr-20-adet",
+  "kod": "196100001801",
+  "sku": "AZ02-0007",
+  "ad": "Lipton Bardak Ihlamur 32 gr 20 Adet",
+  "marka": "LİPTON",
+  "kat": [
+   "k1",
+   "k14"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 5.57,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 111.48,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 32,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 157,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 6.95,
+  "osfU": "adet",
+  "osfT": "2026-11-20",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "lipton-bardak-kusburnu-50-gr-20-adet",
+  "kod": "196100001802",
+  "sku": "AZ02-0008",
+  "ad": "Lipton Bardak Kuşburnu 50 gr 20 Adet",
+  "marka": "LİPTON",
+  "kat": [
+   "k1",
+   "k14"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 5.57,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 111.48,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 128.2,
+  "kdv": 10,
+  "gramaj": 50,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 21,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 7.05,
+  "osfU": "adet",
+  "osfT": "2026-11-21",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "lipton-bardak-papatya-30-gr-20-adet",
+  "kod": "196100001803",
+  "sku": "AZ02-0009",
+  "ad": "Lipton Bardak Papatya 30 gr 20 Adet",
+  "marka": "LİPTON",
+  "kat": [
+   "k1",
+   "k14"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 5.57,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 111.48,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 30,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 76,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 7.15,
+  "osfU": "adet",
+  "osfT": "2026-11-22",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "lipton-bardak-yesil-cay-30-gr-20-adet",
+  "kod": "196100001804",
+  "sku": "AZ02-0010",
+  "ad": "Lipton Bardak Yeşil Çay 30 gr 20 Adet",
+  "marka": "LİPTON",
+  "kat": [
+   "k1",
+   "k14"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 5.57,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 111.48,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 30,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 8,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 7.25,
+  "osfU": "adet",
+  "osfT": "2026-11-23",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nazo-portakal-aromali-toz-icecek-9-gr-24-adet",
+  "kod": "196100000759",
+  "sku": "AZ02-0011",
+  "ad": "Nazo Portakal Aromalı Toz İçecek 9 gr 24 Adet",
+  "marka": "NAZO",
+  "kat": [
+   "k1",
+   "k6"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 12.32,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 24,
+    "fiyat": 295.75,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 9,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 68,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 16,
+  "osfU": "adet",
+  "osfT": "2026-11-04",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nazo-visne-aromali-toz-icecek-9-gr-24-adet",
+  "kod": "196100000758",
+  "sku": "AZ02-0012",
+  "ad": "Nazo Vişne Aromalı Toz İçecek 9 gr 24 Adet",
+  "marka": "NAZO",
+  "kat": [
+   "k1",
+   "k6"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 12.32,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 24,
+    "fiyat": 295.75,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 9,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 250,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 15.75,
+  "osfU": "adet",
+  "osfT": "2026-11-03",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "nescafe-2-si-1-arada-kahve-10-gr-48-adet",
+  "kod": "196100000759",
+  "sku": "AZ02-0013",
+  "ad": "Nescafe 2 Si 1 Arada Kahve 10 gr 48 Adet",
+  "marka": "NESCAFE",
+  "kat": [
+   "k1",
+   "k21"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 11.14,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 48,
+    "fiyat": 534.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 614.82,
+  "kdv": 10,
+  "gramaj": 10,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 16,
+  "stok": 21,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 14.5,
+  "osfU": "adet",
+  "osfT": "2026-11-04",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nescafe-3-u-1-arada-kahve-17-5-gr-56-adet",
+  "kod": "196100000713",
+  "sku": "AZ02-0014",
+  "ad": "Nescafe 3 Ü 1 Arada Kahve 17,5 gr 56 Adet",
+  "marka": "NESCAFE",
+  "kat": [
+   "k1",
+   "k21"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 10.77,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 56,
+    "fiyat": 602.88,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 18,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 13.75,
+  "osfU": "adet",
+  "osfT": "2026-12-04",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nescafe-3-u-1-arada-sutlu-kopuklu-kahve-17-4-gr-48-adet",
+  "kod": "196100000155",
+  "sku": "AZ02-0015",
+  "ad": "Nescafe 3 Ü 1 Arada Sütlü Köpüklü Kahve 17,4 gr 48 Adet",
+  "marka": "NESCAFE",
+  "kat": [
+   "k1",
+   "k21"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 11.14,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 48,
+    "fiyat": 534.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 17,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 253,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 14.25,
+  "osfU": "adet",
+  "osfT": "2026-11-21",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nescafe-3-u-1-arada-sutlu-kopuklu-kahve-17-4-gr-56-adet",
+  "kod": "196100000192",
+  "sku": "AZ02-0016",
+  "ad": "Nescafe 3 Ü 1 Arada Sütlü Köpüklü Kahve 17,4 gr 56 Adet",
+  "marka": "NESCAFE",
+  "kat": [
+   "k1",
+   "k21"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 10.77,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 56,
+    "fiyat": 602.88,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 17,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 18,
+  "stok": 229,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 14,
+  "osfU": "adet",
+  "osfT": "2026-11-04",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "alpella-harby-karamelli-biskuvi-25-gr-24-adet",
+  "kod": "196100000982",
+  "sku": "AZ03-0001",
+  "ad": "Alpella Harby Karamelli Bisküvi 25 gr 24 Adet",
+  "marka": "ALPELLA",
+  "kat": [
+   "k29",
+   "k35"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 11.85,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 24,
+    "fiyat": 284.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 25,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 6,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 14.75,
+  "osfU": "adet",
+  "osfT": "2026-11-11",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "big-babol-stick-cilek-aromali-25-gr-18-adet",
+  "kod": "196100001930",
+  "sku": "AZ03-0002",
+  "ad": "Big Babol Stick Çilek Aromalı 25 gr 18 Adet",
+  "marka": "BİG BABOL",
+  "kat": [
+   "k29",
+   "k37"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 17.69,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 18,
+    "fiyat": 318.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 366.28,
+  "kdv": 10,
+  "gramaj": 25,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 75,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 23.25,
+  "osfU": "adet",
+  "osfT": "2026-11-14",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "bounty-cikolata-57-gr-24-adet",
+  "kod": "196100000917",
+  "sku": "AZ03-0003",
+  "ad": "Bounty Çikolata 57 gr 24 Adet",
+  "marka": "BOUNTY",
+  "kat": [
+   "k29",
+   "k34"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 61.61,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 24,
+    "fiyat": 1478.75,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 57,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 44,
+  "stok": 255,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 85.5,
+  "osfU": "adet",
+  "osfT": "2026-11-27",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nestle-damak-baklava-kare-cikolata-60-gr-6-adet",
+  "kod": "196100001875",
+  "sku": "AZ03-0004",
+  "ad": "Nestle Damak Baklava Kare Çikolata 60 gr 6 Adet",
+  "marka": "NESTLE",
+  "kat": [
+   "k29",
+   "k32"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 89.11,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 6,
+    "fiyat": 534.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 175,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 114.5,
+  "osfU": "adet",
+  "osfT": "2026-11-13",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "nestle-damak-baton-cikolata-30-gr-12-adet",
+  "kod": "196100000418",
+  "sku": "AZ03-0005",
+  "ad": "Nestle Damak Baton Çikolata 30 gr 12 Adet",
+  "marka": "NESTLE",
+  "kat": [
+   "k29",
+   "k32"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 23.7,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 284.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 30,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 111,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 31,
+  "osfU": "adet",
+  "osfT": "2026-11-14",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nestle-damak-inci-kare-cikolata-60-gr-6-adet",
+  "kod": "196100001876",
+  "sku": "AZ03-0006",
+  "ad": "Nestle Damak İnci Kare Çikolata 60 gr 6 Adet",
+  "marka": "NESTLE",
+  "kat": [
+   "k29",
+   "k32"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 89.11,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 6,
+    "fiyat": 534.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 16,
+  "stok": 128,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 116,
+  "osfU": "adet",
+  "osfT": "2026-11-14",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "nestle-damak-kare-cikolata-60-gr-6-adet",
+  "kod": "196100000163",
+  "sku": "AZ03-0007",
+  "ad": "Nestle Damak Kare Çikolata 60 gr 6 Adet",
+  "marka": "NESTLE",
+  "kat": [
+   "k29",
+   "k32"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 87.21,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 6,
+    "fiyat": 523.25,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 601.74,
+  "kdv": 10,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 108.5,
+  "osfU": "adet",
+  "osfT": "2026-12-03",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-intense-gold-mini-135-gr",
+  "kod": "196100001404",
+  "sku": "AZ03-0008",
+  "ad": "Eti Browni İntense Gold Mini 135 gr",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 10.24,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 102.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 135,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 8,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 12.5,
+  "osfU": "adet",
+  "osfT": "2026-11-01",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-intense-kahveli-mini-160-gr",
+  "kod": "196100001401",
+  "sku": "AZ03-0009",
+  "ad": "Eti Browni İntense Kahveli Mini 160 gr",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 10.24,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 102.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 160,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 67,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 13.75,
+  "osfU": "adet",
+  "osfT": "2026-11-25",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-intense-cikolatali-mini-160-gr",
+  "kod": "196100001402",
+  "sku": "AZ03-0010",
+  "ad": "Eti Browni İntense Çikolatalı Mini 160 gr",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 10.24,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 102.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 160,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 143,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 14,
+  "osfU": "adet",
+  "osfT": "2026-11-26",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-intense-karamelli-mini-160-gr",
+  "kod": "196100001403",
+  "sku": "AZ03-0011",
+  "ad": "Eti Browni İntense Karamelli Mini 160 gr",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 10.24,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 102.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 160,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 27,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 14.25,
+  "osfU": "adet",
+  "osfT": "2026-11-27",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-benimo-lokmalik-80-gr-18-adet",
+  "kod": "196100000716",
+  "sku": "AZ03-0012",
+  "ad": "Eti Benimo Lokmalık 80 gr 18 Adet",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k35"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 34.76,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 18,
+    "fiyat": 625.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 719.47,
+  "kdv": 10,
+  "gramaj": 80,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 19,
+  "stok": 226,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 46,
+  "osfU": "adet",
+  "osfT": "2026-11-15",
+  "yeni": "2026-11-27",
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-gold-mini-kakaolu-180-gr",
+  "kod": "196100001878",
+  "sku": "AZ03-0013",
+  "ad": "Eti Browni Gold Mini Kakaolu 180 gr",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 45.5,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 9,
+    "fiyat": 409.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 180,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 220,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 61,
+  "osfU": "adet",
+  "osfT": "2026-11-16",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-kakaolu-kek-45-gr-24-adet",
+  "kod": "196100000825",
+  "sku": "AZ03-0014",
+  "ad": "Eti Browni Kakaolu Kek 45 gr 24 Adet",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 16.11,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 24,
+    "fiyat": 386.75,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 45,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 188,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 21.75,
+  "osfU": "adet",
+  "osfT": "2026-11-16",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-browni-visneli-kek-45-gr-24-adet",
+  "kod": "196100000921",
+  "sku": "AZ03-0015",
+  "ad": "Eti Browni Vişneli Kek 45 gr 24 Adet",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k36"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 16.11,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 24,
+    "fiyat": 386.75,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 45,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 12,
+  "stok": 7,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 20.75,
+  "osfU": "adet",
+  "osfT": "2026-11-04",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-burcak-sutlu-cikolatali-biskuvi-114-gr-12-adet",
+  "kod": "196100000820",
+  "sku": "AZ03-0016",
+  "ad": "Eti Burçak Sütlü Çikolatalı Bisküvi 114 gr 12 Adet",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k35"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 42.66,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 12,
+    "fiyat": 511.88,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 114,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 53,
+  "osfU": "adet",
+  "osfT": "2026-12-02",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-burcak-biskuvi-sade-131-gr-24-adet",
+  "kod": "196100000796",
+  "sku": "AZ03-0017",
+  "ad": "Eti Burçak Bisküvi Sade 131 gr 24 Adet",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k35"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 21.33,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 24,
+    "fiyat": 511.88,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 588.66,
+  "kdv": 10,
+  "gramaj": 131,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 144,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 27.75,
+  "osfU": "adet",
+  "osfT": "2026-11-14",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "eti-burcak-sutlu-kakao-kremali-biskuvi-100-gr-12-adet",
+  "kod": "196100001485",
+  "sku": "AZ03-0018",
+  "ad": "Eti Burçak Sütlü Kakao Kremalı Bisküvi 100 gr 12 Adet",
+  "marka": "ETİ",
+  "kat": [
+   "k29",
+   "k35"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 55.93,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 12,
+    "fiyat": 671.13,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 10,
+  "gramaj": 100,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 20,
+  "stok": 145,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 68.5,
+  "osfU": "adet",
+  "osfT": "2026-11-01",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "balkupu-kup-seker-1-kg",
+  "kod": "196100000183",
+  "sku": "AZ04-0001",
+  "ad": "Balküpü Küp Şeker 1 kg",
+  "marka": "BALKÜPÜ",
+  "kat": [
+   "k41",
+   "k49"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 81.9,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 20,
+    "fiyat": 1638,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 1000,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 215,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 105,
+  "osfU": "adet",
+  "osfT": "2026-11-22",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "balkupu-toz-seker-1-kg",
+  "kod": "196100000184",
+  "sku": "AZ04-0002",
+  "ad": "Balküpü Toz Şeker 1 kg",
+  "marka": "BALKÜPÜ",
+  "kat": [
+   "k41",
+   "k49"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 75.08,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 20,
+    "fiyat": 1501.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 1000,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 179,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 98,
+  "osfU": "adet",
+  "osfT": "2026-11-23",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "boringer-hamur-kabartma-tozu-10-gr-36-adet",
+  "kod": "196100001675",
+  "sku": "AZ04-0003",
+  "ad": "Boringer Hamur Kabartma Tozu 10 gr 36 Adet",
+  "marka": "BORİNGER",
+  "kat": [
+   "k41",
+   "k42"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 2.84,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 36,
+    "fiyat": 102.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 10,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 44,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 3.55,
+  "osfU": "adet",
+  "osfT": "2026-11-02",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "boringer-sekerli-vanilin-5-gr-36-adet",
+  "kod": "196100001676",
+  "sku": "AZ04-0004",
+  "ad": "Boringer Şekerli Vanilin 5 gr 36 Adet",
+  "marka": "BORİNGER",
+  "kat": [
+   "k41",
+   "k42"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 2.84,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 36,
+    "fiyat": 102.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 117.74,
+  "kdv": 1,
+  "gramaj": 5,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 7,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 3.6,
+  "osfU": "adet",
+  "osfT": "2026-11-03",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "dr-oetker-hamur-kabartma-tozu-5-adet-50-gr",
+  "kod": "196100001926",
+  "sku": "AZ04-0005",
+  "ad": "Dr Oetker Hamur Kabartma Tozu 5 Adet 50 gr",
+  "marka": "DR OETKER",
+  "kat": [
+   "k41",
+   "k42"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 6.83,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 5,
+    "fiyat": 34.13,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 50,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 153,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 8.35,
+  "osfU": "adet",
+  "osfT": "2026-11-10",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "indomie-korili-noodle-75-gr-40-adet",
+  "kod": "196100001042",
+  "sku": "AZ04-0006",
+  "ad": "İndomie Körili Noodle 75 gr 40 Adet",
+  "marka": "İNDOMİE",
+  "kat": [
+   "k41",
+   "k102"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 15.64,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 40,
+    "fiyat": 625.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 75,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 19,
+  "stok": 184,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 21.5,
+  "osfU": "adet",
+  "osfT": "2026-11-17",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "indomie-sebzeli-noodle-75-gr-40-adet",
+  "kod": "196100001594",
+  "sku": "AZ04-0007",
+  "ad": "İndomie Sebzeli Noodle 75 gr 40 Adet",
+  "marka": "İNDOMİE",
+  "kat": [
+   "k41",
+   "k102"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 15.64,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 40,
+    "fiyat": 625.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 75,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 19.5,
+  "osfU": "adet",
+  "osfT": "2026-12-01",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "indomie-tavuklu-noodle-70-gr-40-adet",
+  "kod": "196100001592",
+  "sku": "AZ04-0008",
+  "ad": "İndomie Tavuklu Noodle 70 gr 40 Adet",
+  "marka": "İNDOMİE",
+  "kat": [
+   "k41",
+   "k102"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 15.64,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 40,
+    "fiyat": 625.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 70,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 204,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 21.75,
+  "osfU": "adet",
+  "osfT": "2026-11-27",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-anali-kizli-corbasi-92-gr-12-adet",
+  "kod": "196100001658",
+  "sku": "AZ04-0009",
+  "ad": "Knorr Analı Kızlı Çorbası 92 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 536.34,
+  "kdv": 1,
+  "gramaj": 92,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 14,
+  "stok": 198,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 49,
+  "osfU": "adet",
+  "osfT": "2026-11-12",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-brokoli-corbasi-70-gr-12-adet",
+  "kod": "196100001659",
+  "sku": "AZ04-0010",
+  "ad": "Knorr Brokoli Çorbası 70 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 70,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 202,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 49.75,
+  "osfU": "adet",
+  "osfT": "2026-11-13",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-domates-corbasi-69-gr-12-adet",
+  "kod": "196100000610",
+  "sku": "AZ04-0011",
+  "ad": "Knorr Domates Çorbası 69 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 69,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 3,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 53,
+  "osfU": "adet",
+  "osfT": "2026-11-17",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-dugun-corbasi-72-gr-12-adet",
+  "kod": "196100000693",
+  "sku": "AZ04-0012",
+  "ad": "Knorr Düğün Çorbası 72 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 72,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 14,
+  "stok": 153,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 47.5,
+  "osfU": "adet",
+  "osfT": "2026-11-19",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-ezogelin-corbasi-74-gr-12-adet",
+  "kod": "196100000608",
+  "sku": "AZ04-0013",
+  "ad": "Knorr Ezogelin Çorbası 74 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 74,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 170,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 51.5,
+  "osfU": "adet",
+  "osfT": "2026-11-15",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-iskembe-corbasi-63-gr-12-adet",
+  "kod": "196100000687",
+  "sku": "AZ04-0014",
+  "ad": "Knorr İşkembe Çorbası 63 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 536.34,
+  "kdv": 1,
+  "gramaj": 63,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 212,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 49.75,
+  "osfU": "adet",
+  "osfT": "2026-11-13",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-kremali-mantar-corbasi-63-gr-12-adet",
+  "kod": "196100000690",
+  "sku": "AZ04-0015",
+  "ad": "Knorr Kremalı Mantar Çorbası 63 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 63,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 14,
+  "stok": 131,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 52.5,
+  "osfU": "adet",
+  "osfT": "2026-11-16",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "knorr-kremali-tavuk-corbasi-65-gr-12-adet",
+  "kod": "196100000681",
+  "sku": "AZ04-0016",
+  "ad": "Knorr Kremalı Tavuk Çorbası 65 gr 12 Adet",
+  "marka": "KNORR",
+  "kat": [
+   "k41",
+   "k47"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.87,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 466.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 1,
+  "gramaj": 65,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 52.5,
+  "osfU": "adet",
+  "osfT": "2026-12-05",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "metan-lavobo-acici-40-gr-12-adet",
+  "kod": "196100000866",
+  "sku": "AZ06-0001",
+  "ad": "Metan Lavobo Açıcı 40 gr 12 Adet",
+  "marka": "METAN",
+  "kat": [
+   "k103",
+   "k121"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 22.75,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 273,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 40,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 225,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 28.75,
+  "osfU": "adet",
+  "osfT": "2026-11-03",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "florex-cop-poseti-jumbo-orta-boy-80-x-110-400-gr-10-adet",
+  "kod": "196100000428",
+  "sku": "AZ06-0002",
+  "ad": "Florex Çöp Poşeti Jumbo Orta Boy 80 x 110 400 gr 10 Adet",
+  "marka": "FLOREX",
+  "kat": [
+   "k103",
+   "k131"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 56.88,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 568.75,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 20,
+    "fiyat": 1137.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 400,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 34,
+  "stok": 7,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 751,
+  "osfU": "paket",
+  "osfT": "2026-11-24",
+  "yeni": "2026-11-27",
+  "ozelSatis": null
+ },
+ {
+  "id": "florex-cop-poseti-pro-jumbo-80-x-110-500-gr-10-adet",
+  "kod": "196100000553",
+  "sku": "AZ06-0003",
+  "ad": "Florex Çöp Poşeti Pro Jumbo 80 x 110 500 gr 10 Adet",
+  "marka": "FLOREX",
+  "kat": [
+   "k103",
+   "k131"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 73.94,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 739.38,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 20,
+    "fiyat": 1478.75,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 1700.56,
+  "kdv": 20,
+  "gramaj": 500,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 83,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 961.5,
+  "osfU": "paket",
+  "osfT": "2026-11-14",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "domestos-wc-blok-5li-guc-cam-ferahligi-50-g",
+  "kod": "196100001751",
+  "sku": "AZ06-0004",
+  "ad": "Domestos WC Blok 5li Güç Çam Ferahlığı 50 g",
+  "marka": "DOMESTOS",
+  "kat": [
+   "k103",
+   "k113"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 89.7,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 250,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 92,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 23.75,
+  "osfU": "adet",
+  "osfT": "2026-11-24",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "domestos-wc-blok-5li-guc-manolya-ferahligi-50-g",
+  "kod": "196100001752",
+  "sku": "AZ06-0005",
+  "ad": "Domestos WC Blok 5li Güç Manolya Ferahlığı 50 g",
+  "marka": "DOMESTOS",
+  "kat": [
+   "k103",
+   "k113"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 89.7,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 250,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 236,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 24.25,
+  "osfU": "adet",
+  "osfT": "2026-11-25",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "domestos-wc-blok-5li-guc-okyanus-ferahligi-50-g",
+  "kod": "196100001939",
+  "sku": "AZ06-0006",
+  "ad": "Domestos WC Blok 5li Güç Okyanus Ferahlığı 50 g",
+  "marka": "DOMESTOS",
+  "kat": [
+   "k103",
+   "k113"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 89.7,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 250,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 206,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 23.5,
+  "osfU": "adet",
+  "osfT": "2026-11-23",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "domestos-camasir-suyu-ultra-beyaz-3240-ml",
+  "kod": "196100001749",
+  "sku": "AZ06-0007",
+  "ad": "Domestos Çamaşır Suyu Ultra Beyaz 3240 ml",
+  "marka": "DOMESTOS",
+  "kat": [
+   "k103",
+   "k104"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 263.49,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 3240,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 216,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 337.5,
+  "osfU": "adet",
+  "osfT": "2026-11-22",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "omo-matik-toz-camasir-deterjani-6-kg",
+  "kod": "196100001016",
+  "sku": "AZ06-0008",
+  "ad": "Omo Matik Toz Çamaşır Deterjanı 6 kg",
+  "marka": "OMO",
+  "kat": [
+   "k103",
+   "k104"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 594.26,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 683.4,
+  "kdv": 20,
+  "gramaj": 6000,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 18,
+  "stok": 44,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 820.5,
+  "osfU": "adet",
+  "osfT": "2026-11-18",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "acord-temizlik-bezi-3-adet",
+  "kod": "196100000817",
+  "sku": "AZ06-0009",
+  "ad": "Acord Temizlik Bezi 3 Adet",
+  "marka": "ACCORD",
+  "kat": [
+   "k103",
+   "k121"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 11.38,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 3,
+    "fiyat": 34.13,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 400,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 15.5,
+  "osfU": "adet",
+  "osfT": "2026-12-04",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "florex-cop-poseti-mini-boy-44-x-45-40-adet",
+  "kod": "196100001089",
+  "sku": "AZ06-0010",
+  "ad": "Florex Çöp Poşeti Mini Boy 44 x 45 40 Adet",
+  "marka": "FLOREX",
+  "kat": [
+   "k103",
+   "k131"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 22.75,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 40,
+    "fiyat": 910,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 50,
+    "fiyat": 1137.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 400,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 162,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 1110.5,
+  "osfU": "paket",
+  "osfT": "2026-11-10",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "florex-buzgulu-cop-poseti-buyuk-boy-10-adet",
+  "kod": "196100001739",
+  "sku": "AZ06-0011",
+  "ad": "Florex Büzgülü Çöp Poşeti Büyük Boy 10 Adet",
+  "marka": "FLOREX",
+  "kat": [
+   "k103",
+   "k131"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 34.13,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 341.25,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 20,
+    "fiyat": 682.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 400,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 20,
+  "stok": 219,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 430,
+  "osfU": "paket",
+  "osfT": "2026-11-12",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "florex-buzgulu-cop-poseti-orta-boy-10-adet",
+  "kod": "196100001740",
+  "sku": "AZ06-0012",
+  "ad": "Florex Büzgülü Çöp Poşeti Orta Boy 10 Adet",
+  "marka": "FLOREX",
+  "kat": [
+   "k103",
+   "k131"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 34.13,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 10,
+    "fiyat": 341.25,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 20,
+    "fiyat": 682.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 400,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 236,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 437,
+  "osfU": "paket",
+  "osfT": "2026-11-13",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "berrak-kagit-havlu-12-adet",
+  "kod": "196100001877",
+  "sku": "AZ07-0001",
+  "ad": "Berrak Kağıt Havlu 12 Adet",
+  "marka": "BERRAK",
+  "kat": [
+   "k132",
+   "k135"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 18.48,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 221.81,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 255.08,
+  "kdv": 20,
+  "gramaj": 350,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 177,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 24.5,
+  "osfU": "adet",
+  "osfT": "2026-11-15",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "freshmaker-cep-islak-mendil-36-adet",
+  "kod": "196100000901",
+  "sku": "AZ07-0002",
+  "ad": "Freshmaker Cep Islak Mendil 36 Adet",
+  "marka": "FRESMAKER",
+  "kat": [
+   "k132",
+   "k133"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 6.32,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 36,
+    "fiyat": 227.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 350,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 7,
+  "stok": 81,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 7.85,
+  "osfU": "adet",
+  "osfT": "2026-11-11",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "only-tuvalet-kagidi-16-adet",
+  "kod": "196100001059",
+  "sku": "AZ07-0003",
+  "ad": "Only Tuvalet Kağıdı 16 Adet",
+  "marka": "ONLY",
+  "kat": [
+   "k132",
+   "k134"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 12.09,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 16,
+    "fiyat": 193.38,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 350,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 153,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 16.25,
+  "osfU": "adet",
+  "osfT": "2026-11-07",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "elde-islak-mendil-100-adet",
+  "kod": "196100001384",
+  "sku": "AZ07-0004",
+  "ad": "Elde Islak Mendil 100 Adet",
+  "marka": "ELDE",
+  "kat": [
+   "k132",
+   "k133"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 56.06,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 35000,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 9,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 0.8,
+  "osfU": "adet",
+  "osfT": "2026-11-08",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "elde-yuzey-temizleyici-mendil",
+  "kod": "196100001826",
+  "sku": "AZ07-0005",
+  "ad": "Elde Yüzey Temizleyici Mendil",
+  "marka": "ELDE",
+  "kat": [
+   "k132",
+   "k133"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 134.55,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 350,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 5,
+  "stok": 65,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 186,
+  "osfU": "adet",
+  "osfT": "2026-11-18",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "arko-yagli-krem-20-cc-12-adet",
+  "kod": "196100000650",
+  "sku": "AZ08-0001",
+  "ad": "Arko Yağlı Krem 20 cc 12 Adet",
+  "marka": "ARKO",
+  "kat": [
+   "k139",
+   "k154"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 36.97,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 443.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 510.17,
+  "kdv": 20,
+  "gramaj": 20,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 46.75,
+  "osfU": "adet",
+  "osfT": "2026-12-03",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "colgate-uclu-etki-dis-macunu-50-ml-12-adet",
+  "kod": "196100000536",
+  "sku": "AZ08-0002",
+  "ad": "Colgate Üçlü Etki Diş Macunu 50 ml 12 Adet",
+  "marka": "COLGATE",
+  "kat": [
+   "k139",
+   "k178"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 34.13,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 12,
+    "fiyat": 409.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 50,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 179,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 45.25,
+  "osfU": "adet",
+  "osfT": "2026-11-24",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "haci-sakir-dogal-beyaz-sabun-150-gr-4-adet",
+  "kod": "196100001632",
+  "sku": "AZ08-0003",
+  "ad": "Hacı Şakir Doğal Beyaz Sabun 150 gr 4 Adet",
+  "marka": "HACI ŞAKİR",
+  "kat": [
+   "k139",
+   "k169"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 42.66,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 4,
+    "fiyat": 170.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 150,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 162,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 55,
+  "osfU": "adet",
+  "osfT": "2026-11-13",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "haci-sakir-gul-kalip-sabun-150-gr-4-adet",
+  "kod": "196100001906",
+  "sku": "AZ08-0004",
+  "ad": "Hacı Şakir Gül Kalıp Sabun 150 gr 4 Adet",
+  "marka": "HACI ŞAKİR",
+  "kat": [
+   "k139",
+   "k169"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 42.66,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 4,
+    "fiyat": 170.63,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 150,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 51,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 58.5,
+  "osfU": "adet",
+  "osfT": "2026-11-17",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "dove-sabun-beauty-cream-bar-90-gr",
+  "kod": "196100000646",
+  "sku": "AZ08-0005",
+  "ad": "Dove Sabun Beauty Cream Bar 90 gr",
+  "marka": "DOVE",
+  "kat": [
+   "k139",
+   "k169"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 78.49,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 90,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 248,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 107,
+  "osfU": "adet",
+  "osfT": "2026-11-26",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "dove-sabun-gentle-exfoliating-100-gr",
+  "kod": "196100000644",
+  "sku": "AZ08-0006",
+  "ad": "Dove Sabun Gentle Exfoliating 100 gr",
+  "marka": "DOVE",
+  "kat": [
+   "k139",
+   "k169"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 78.49,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 90.26,
+  "kdv": 20,
+  "gramaj": 100,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 4,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 104,
+  "osfU": "adet",
+  "osfT": "2026-11-24",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "dove-sabun-go-fresh-touch-90-gr",
+  "kod": "196100001347",
+  "sku": "AZ08-0007",
+  "ad": "Dove Sabun Go Fresh Touch 90 gr",
+  "marka": "DOVE",
+  "kat": [
+   "k139",
+   "k169"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 78.49,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 90,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 179,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 105.5,
+  "osfU": "adet",
+  "osfT": "2026-11-25",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "dove-sabun-pink-90-gr",
+  "kod": "196100001346",
+  "sku": "AZ08-0008",
+  "ad": "Dove Sabun Pink 90 gr",
+  "marka": "DOVE",
+  "kat": [
+   "k139",
+   "k169"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 78.49,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 90,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 142,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 104,
+  "osfU": "adet",
+  "osfT": "2026-11-24",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "bogazici-limon-kolonyasi-200-ml",
+  "kod": "196100001905",
+  "sku": "AZ08-0009",
+  "ad": "Boğaziçi Limon Kolonyası 200 ml",
+  "marka": "BOĞAZİÇİ",
+  "kat": [
+   "k139",
+   "k146"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 112.13,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 200,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 40,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 150.5,
+  "osfU": "adet",
+  "osfT": "2026-11-16",
+  "yeni": "2026-11-27",
+  "ozelSatis": null
+ },
+ {
+  "id": "dalin-bebe-sampuani-500-ml",
+  "kod": "196100001270",
+  "sku": "AZ08-0010",
+  "ad": "Dalin Bebe Şampuanı 500 ml",
+  "marka": "DALİN",
+  "kat": [
+   "k139",
+   "k173"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 145.76,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 500,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 181,
+  "osfU": "adet",
+  "osfT": "2026-12-02",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "blendax-isirgan-ozlu-sampuan-500-ml",
+  "kod": "196100001897",
+  "sku": "AZ08-0011",
+  "ad": "Blendax Isırgan Özlü Şampuan 500 ml",
+  "marka": "BLENDAX",
+  "kat": [
+   "k139",
+   "k173"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 154.73,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 177.94,
+  "kdv": 20,
+  "gramaj": 500,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 249,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 210.5,
+  "osfU": "adet",
+  "osfT": "2026-11-08",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "blendax-kiraz-cicegi-ozlu-sampuan-500-ml",
+  "kod": "196100001590",
+  "sku": "AZ08-0012",
+  "ad": "Blendax Kiraz Çiçeği Özlü Şampuan 500 ml",
+  "marka": "BLENDAX",
+  "kat": [
+   "k139",
+   "k173"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 154.73,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 500,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 50,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 207.5,
+  "osfU": "adet",
+  "osfT": "2026-11-25",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "blendax-zeytinyagi-ozlu-sampuan-500-ml",
+  "kod": "196100001588",
+  "sku": "AZ08-0013",
+  "ad": "Blendax Zeytinyağı Özlü Şampuan 500 ml",
+  "marka": "BLENDAX",
+  "kat": [
+   "k139",
+   "k173"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 154.73,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 500,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 6,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 201.5,
+  "osfU": "adet",
+  "osfT": "2026-11-23",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "blendax-aloe-vera-ozlu-sampuan-500-ml",
+  "kod": "196100001589",
+  "sku": "AZ08-0014",
+  "ad": "Blendax Aloe Vera Özlü Şampuan 500 ml",
+  "marka": "BLENDAX",
+  "kat": [
+   "k139",
+   "k173"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 154.73,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 500,
+  "gramajTur": "ml",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 86,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 204.5,
+  "osfU": "adet",
+  "osfT": "2026-11-24",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "efsane-kus-yemi-250-gr",
+  "kod": "196100001962",
+  "sku": "AZ09-0001",
+  "ad": "Efsane Kuş Yemi 250 gr",
+  "marka": "EFSANE",
+  "kat": [
+   "k188",
+   "k200"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 56.06,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 250,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 5,
+  "stok": 152,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 68.5,
+  "osfU": "adet",
+  "osfT": "2026-11-19",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "erdinc-muhabbet-kus-yemi-250-gr",
+  "kod": "196100001158",
+  "sku": "AZ09-0002",
+  "ad": "Erdinç Muhabbet Kuş Yemi 250 gr",
+  "marka": "ERDİNÇ",
+  "kat": [
+   "k188",
+   "k200"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 56.06,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 64.47,
+  "kdv": 20,
+  "gramaj": 250,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 72,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 75.5,
+  "osfU": "adet",
+  "osfT": "2026-11-25",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "yumurta-poseti-0-5lik-1-kg",
+  "kod": "196100000512",
+  "sku": "AZ09-0003",
+  "ad": "Yumurta Poşeti 0.5lik 1 kg",
+  "marka": "AZM",
+  "kat": [
+   "k188",
+   "k213"
+  ],
+  "varsayilan": "Adet",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 201.83,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Paket",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 1000,
+  "gramajTur": "g",
+  "gramajTahmini": false,
+  "puan": 0,
+  "stok": 166,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 279,
+  "osfU": "adet",
+  "osfT": "2026-11-27",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "beybi-latex-eldiven-l-beden-100-adet",
+  "kod": "196100000699",
+  "sku": "AZ09-0004",
+  "ad": "Beybi Latex Eldiven L Beden 100 Adet",
+  "marka": "BEYBİ",
+  "kat": [
+   "k188",
+   "k196"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 2.28,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 100,
+    "fiyat": 227.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "ml",
+  "gramajTahmini": true,
+  "puan": 7,
+  "stok": 174,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 3.05,
+  "osfU": "adet",
+  "osfT": "2026-11-25",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "beybi-latex-eldiven-m-beden-100-adet",
+  "kod": "196100000849",
+  "sku": "AZ09-0005",
+  "ad": "Beybi Latex Eldiven M Beden 100 Adet",
+  "marka": "BEYBİ",
+  "kat": [
+   "k188",
+   "k196"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 2.28,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 100,
+    "fiyat": 227.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 0,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 2.95,
+  "osfU": "adet",
+  "osfT": "2026-12-01",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "beybi-latex-eldiven-s-beden-100-adet",
+  "kod": "196100000733",
+  "sku": "AZ09-0006",
+  "ad": "Beybi Latex Eldiven S Beden 100 Adet",
+  "marka": "BEYBİ",
+  "kat": [
+   "k188",
+   "k196"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 2.28,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 100,
+    "fiyat": 227.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 4,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 3,
+  "osfU": "adet",
+  "osfT": "2026-11-05",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "duracell-kalem-pil-20-adet",
+  "kod": "196100001312",
+  "sku": "AZ09-0007",
+  "ad": "Duracell Kalem Pil 20 Adet",
+  "marka": "DURACELL",
+  "kat": [
+   "k188",
+   "k197"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.67,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 773.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 889.53,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 23,
+  "stok": 64,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 53,
+  "osfU": "adet",
+  "osfT": "2026-11-17",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "duracell-kumanda-pil-20-adet",
+  "kod": "196100001904",
+  "sku": "AZ09-0008",
+  "ad": "Duracell Kumanda Pil 20 Adet",
+  "marka": "DURACELL",
+  "kat": [
+   "k188",
+   "k197"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 38.67,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 20,
+    "fiyat": 773.5,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 55,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 51.5,
+  "osfU": "adet",
+  "osfT": "2026-11-15",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "quickstar-japon-yapistirici-50-ad",
+  "kod": "196100000745",
+  "sku": "AZ09-0009",
+  "ad": "Quıckstar Japon Yapıştırıcı 50 ad",
+  "marka": "QUICKSTAR",
+  "kat": [
+   "k188",
+   "k206"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 4.32,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 50,
+    "fiyat": 216.13,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 76,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 5.9,
+  "osfU": "adet",
+  "osfT": "2026-11-17",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "karton-bardak-7-oz-50-adet",
+  "kod": "196100001125",
+  "sku": "AZ09-0010",
+  "ad": "Karton Bardak 7 Oz 50 Adet",
+  "marka": "AZM",
+  "kat": [
+   "k188",
+   "k196"
+  ],
+  "varsayilan": "Koli",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 0.73,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 50,
+    "fiyat": 36.4,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Koli",
+    "adet": 3000,
+    "fiyat": 2184,
+    "aktif": true,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 66,
+  "stok": 61,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 44.5,
+  "osfU": "paket",
+  "osfT": "2026-11-19",
+  "yeni": null,
+  "ozelSatis": null
+ },
+ {
+  "id": "karton-bardak-12-oz-40-adet",
+  "kod": "196100001967",
+  "sku": "AZ09-0011",
+  "ad": "Karton Bardak 12 Oz 40 Adet",
+  "marka": "AZM",
+  "kat": [
+   "k188",
+   "k196"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 1.71,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 40,
+    "fiyat": 68.25,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": null,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 209,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 2.3,
+  "osfU": "adet",
+  "osfT": "2026-11-24",
+  "yeni": "2026-11-30",
+  "ozelSatis": null
+ },
+ {
+  "id": "karton-corba-kase-kapak-25-adet",
+  "kod": "196100001729",
+  "sku": "AZ09-0012",
+  "ad": "Karton Çorba Kase + Kapak 25 Adet",
+  "marka": "AZM",
+  "kat": [
+   "k188",
+   "k196"
+  ],
+  "varsayilan": "Paket",
+  "secenekler": [
+   {
+    "tip": "Adet",
+    "adet": 1,
+    "fiyat": 3.41,
+    "aktif": true,
+    "kaynak": "Türetilmiş"
+   },
+   {
+    "tip": "Paket",
+    "adet": 25,
+    "fiyat": 85.31,
+    "aktif": true,
+    "kaynak": "Azem"
+   },
+   {
+    "tip": "Koli",
+    "adet": 0,
+    "fiyat": 0,
+    "aktif": false,
+    "kaynak": "Azem"
+   }
+  ],
+  "eski": 98.11,
+  "kdv": 20,
+  "gramaj": 60,
+  "gramajTur": "g",
+  "gramajTahmini": true,
+  "puan": 0,
+  "stok": 35,
+  "kritik": 12,
+  "sinir": {
+   "mod": "kategori",
+   "tMin": 0,
+   "tMax": 0
+  },
+  "aktif": true,
+  "osf": 4.25,
+  "osfU": "adet",
+  "osfT": "2026-11-02",
+  "yeni": null,
+  "ozelSatis": null
+ }
+]

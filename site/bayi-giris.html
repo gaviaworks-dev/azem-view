@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Azem Bayi Platformu · Giriş</title>
+<meta name="description" content="Azem Toptan'ın onaylı ticari müşterilerine özel platform. Kullanıcı adınız ve şifreniz Azem Toptan tarafından tanımlanır.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/azem-logo.svg" type="image/svg+xml">
+<link rel="manifest" href="bayi.webmanifest">
+<meta name="theme-color" content="#1a114d">
+<link rel="stylesheet" href="fa/css/all.min.css">
+<link rel="stylesheet" href="bayi.css">
+</head>
+<body data-page="bayi-giris" data-shell="bayi" class="blog-body">
+<main class="blog">
+  <section class="blog__brand">
+    <a href="index.html" class="blog__logo"><img src="img/azem-logo.svg" alt="Azem Toptan" width="120" height="46"></a>
+    <span class="blog__k"><i class="fa-solid fa-lock"></i>Yalnız onaylı ticari müşteriler</span>
+    <h1>Azem Bayi Platformu</h1>
+    <p>Mağazadaki rafınız artık cebinizde: size özel fiyatlar, günlük ve haftalık insertler, önerilen satış fiyatı ve kazancınız tek ekranda.</p>
+    <ul>
+      <li><i class="fa-solid fa-tags"></i><span><b>Size özel alış fiyatı</b>Başka müşterinin fiyatını kimse görmez</span></li>
+      <li><i class="fa-solid fa-newspaper"></i><span><b>Günlük ve haftalık insertler</b>WhatsApp'tan gelen fırsatlar, tek dokunuşla sipariş</span></li>
+      <li><i class="fa-solid fa-chart-line"></i><span><b>Önerilen satış fiyatı ve kazanç</b>Ne kadar kazanacağınızı alırken görün</span></li>
+      <li><i class="fa-solid fa-barcode"></i><span><b>Barkodla hızlı ve tekrar sipariş</b>Excel ile toplu sipariş</span></li>
+    </ul>
+  </section>
+  <section class="blog__card">
+    <h2>Bayi girişi</h2>
+    <p class="bt-muted">Kullanıcı adınız ve şifreniz Azem Toptan tarafından tanımlanır. Bu ekranda üyelik oluşturulmaz.</p>
+    <form id="bLogin" class="bt-form bt-form--1" novalidate>
+      <label class="bt-fld"><span>Kullanıcı adı veya bayi kodu</span><input name="user" autocomplete="username" placeholder="yildizgida · AZM-1042" required></label>
+      <label class="bt-fld"><span>Şifre</span><input name="pass" type="password" autocomplete="current-password" required></label>
+      <p class="bt-alert is-err" id="bLoginErr" hidden></p>
+      <div class="blog__row"><label class="bt-chk"><input type="checkbox" checked>Beni hatırla</label><a class="bt-lnk" href="sifremi-unuttum.html#ticari">Şifremi unuttum</a></div>
+      <button class="bt-btn bt-btn--block bt-btn--lg" type="submit"><i class="fa-solid fa-right-to-bracket"></i>Giriş yap</button>
+    </form>
+    <div class="blog__alt"><a href="iletisim.html#bayi"><i class="fa-solid fa-handshake"></i>Bayimiz olmak ister misiniz? Talep gönderin</a><a href="index.html"><i class="fa-solid fa-cart-shopping"></i>Bireysel alışveriş sitesine dön</a></div>
+    <div class="blog__demo">Prototip: <code>yildizgida</code> · <code>azem2026</code> (Altın bayi) — fatura bilgisi eksik hesap: <code>kuzeymarket</code> · <code>bayi2210</code></div>
+  </section>
+</main>
+<footer class="bfoot bfoot--login"><span>© 2027 Azem Toptan</span><a class="foot-sign" href="index.html"><span class="gw-code">&lt;/&gt;</span> Gavia Works</a></footer>
+<div class="bt-toasts" id="bToasts" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="iller.js"></script>
+<script src="kurumsal.js"></script>
+<script src="legal.js"></script>
+<script src="app.js"></script>
+<script src="bayi.js"></script>
+</body>
+</html>

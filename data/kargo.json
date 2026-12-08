@@ -1,0 +1,111 @@
+{
+  "bolgeler": {
+    "Şişli": "Avrupa 1",
+    "Beşiktaş": "Avrupa 1",
+    "Beyoğlu": "Avrupa 1",
+    "Kağıthane": "Avrupa 1",
+    "Sarıyer": "Avrupa 1",
+    "Bağcılar": "Avrupa 2",
+    "Esenler": "Avrupa 2",
+    "Güngören": "Avrupa 2",
+    "Bahçelievler": "Avrupa 2",
+    "Fatih": "Avrupa 2",
+    "Kadıköy": "Anadolu",
+    "Üsküdar": "Anadolu",
+    "Ataşehir": "Anadolu",
+    "Ümraniye": "Anadolu"
+  },
+  "varsayilanBolge": "Avrupa 2",
+  "araclar": {
+    "Avrupa 1": "34 AZM 101",
+    "Avrupa 2": "34 AZM 102",
+    "Anadolu": "34 AZM 103",
+    "Diğer": "Anlaşmalı kargo"
+  },
+  "sorunlar": [
+    "Adreste bulunamadı",
+    "Alıcı teslim almadı",
+    "Hasarlı / ezik koli",
+    "Eksik ürün",
+    "Adres hatalı",
+    "İade talebi"
+  ],
+  "kullanicilar": [
+    {
+      "kod": "KRG-01",
+      "ad": "Anlaşmalı kargo · Şişli şube",
+      "sube": "Şişli şube",
+      "aktif": true,
+      "son": "2026-12-01T08:10:00"
+    },
+    {
+      "kod": "KRG-02",
+      "ad": "Anlaşmalı kargo · Anadolu aktarma",
+      "sube": "Ümraniye aktarma",
+      "aktif": false,
+      "son": ""
+    }
+  ],
+  "sevkler": [
+    {
+      "t": "2026-12-01T08:10:00",
+      "r": "Avrupa 1",
+      "v": "34 AZM 101",
+      "n": 4,
+      "pk": 38,
+      "by": "KRG-01"
+    },
+    {
+      "t": "2026-11-30T08:05:00",
+      "r": "Anadolu",
+      "v": "34 AZM 103",
+      "n": 2,
+      "pk": 14,
+      "by": "KRG-01"
+    }
+  ],
+  "bolgeUcret": [
+    {
+      "ad": "İstanbul Avrupa yakası",
+      "sure": "1 iş günü",
+      "yontem": "Azem aracı veya kargo",
+      "ucret": 149.9
+    },
+    {
+      "ad": "İstanbul Anadolu yakası",
+      "sure": "1–2 iş günü",
+      "yontem": "Kargo",
+      "ucret": 149.9
+    },
+    {
+      "ad": "Marmara (Kocaeli, Tekirdağ, Bursa…)",
+      "sure": "2 iş günü",
+      "yontem": "Kargo",
+      "ucret": 179.9
+    },
+    {
+      "ad": "Diğer iller",
+      "sure": "2–3 iş günü",
+      "yontem": "Kargo",
+      "ucret": 199.9
+    }
+  ],
+  "agirlik": [
+    {
+      "ad": "0–10 kg",
+      "ek": 0
+    },
+    {
+      "ad": "10–30 kg",
+      "ek": 40
+    },
+    {
+      "ad": "30–60 kg",
+      "ek": 90
+    },
+    {
+      "ad": "60 kg üzeri",
+      "ek": 160
+    }
+  ]
+}

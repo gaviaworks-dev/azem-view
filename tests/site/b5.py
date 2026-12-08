@@ -1,0 +1,43 @@
+# v7: panel ayarlarına bağlı gösterim (KDV dahil/hariç, ÖSF, kazanç), ödeme yöntemleri ve kartla ödeme, müşteriye özel insert, özel satış müşteri seçimi, durum adları
+from playwright.sync_api import sync_playwright
+B="file://"+__import__("os").path.abspath(__import__("os").path.join(__import__("os").path.dirname(__file__),"../../site"))+"/"; R=[]
+def ok(n,c,x=""): R.append(("OK   " if c else "HATA ")+n+(" · "+str(x) if x and not c else ""))
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path="/usr/bin/google-chrome",args=["--no-sandbox"])
+    for w in (1440,390):
+        pg=b.new_page(viewport={"width":w,"height":900}); er=[]; pg.on("pageerror",lambda e: er.append(str(e))); pg.route("http*://**",lambda r:r.abort())
+        E=pg.evaluate; W=lambda t=400: pg.wait_for_timeout(t)
+        pg.goto(B+"bayi-giris.html"); E("localStorage.clear()")
+        def giris(u,s):
+            E("if(window.AZ){AZ.S.user=null;AZ.save()}"); pg.goto(B+"bayi-giris.html"); W(); pg.fill("[name=user]",u); pg.fill("[name=pass]",s); pg.click("#bLogin button[type=submit]"); W(700)
+        giris("yildizgida","azem2026")
+        t=pg.inner_text("#bMain"); ok(f"{w} ana ekran: Size özel kampanyalar + Popüler ürünler", "Size özel kampanyalar" in t and "Popüler ürünler" in t and "Yıldız Gıda'ya özel" in t)
+        pg.goto(B+"bayi.html#urun/karton-bardak-7-oz-50-adet"); W(500)
+        ok(f"{w} varsayılan: KDV hariç büyük", "KDV hariç ·" in pg.inner_text(".bu__price") and "1.950,00" not in pg.inner_text(".bu__price b"))
+        E("AZ.S.bayiAyar={kdvGosterim:'Dahil'};AZ.save()"); pg.reload(); W(600)
+        ok(f"{w} ayar Dahil: KDV dahil 1.950 büyük", "1.950,00" in pg.inner_text(".bu__price b") and "KDV dahil ·" in pg.inner_text(".bu__price"))
+        pg.goto(B+"bayi.html#magaza/icecek"); W(500); ok(f"{w} rafta kart KDV dahil etiketi", "KDV dahil ·" in pg.inner_text(".bc >> nth=0"))
+        E("AZ.S.bayiAyar={kazancGoster:false};AZ.save()"); pg.goto(B+"bayi.html#urun/karton-bardak-7-oz-50-adet"); pg.reload(); W(600)
+        ok(f"{w} kazanç kapalı: ÖSF var, kazanç yok", "Önerilen satış fiyatı" in pg.inner_text(".bu") and "Tahmini brüt kazanç" not in pg.inner_text(".bu__buy"))
+        E("AZ.S.bayiAyar={osfGoster:false};AZ.save()"); pg.reload(); W(600)
+        ok(f"{w} ÖSF kapalı: ÖSF bloğu yok", "Önerilen satış fiyatı" not in pg.inner_text(".bu__buy"))
+        E("AZ.S.bayiAyar={odeme:{cari:false,havale:false,kart:true,saglayici:'iyzico',mod:'Test'}};AZ.save()")
+        E("AZ.S.bcart=[{id:'balkupu-toz-seker-1-kg',q:2,u:AZ.prod('balkupu-toz-seker-1-kg').def||'koli'}];AZ.save()")
+        pg.goto(B+"bayi.html#sepet"); pg.reload(); W(600)
+        tx=pg.inner_text("#bMain"); ok(f"{w} sepette yalnız kart (iyzico)", "iyzico" in tx and "Cari hesap" not in tx and "Havale / EFT" not in tx)
+        E("document.querySelector('[data-b-co=agree]').click()"); W(200); pg.click("[data-b=order]"); W(500)
+        ok(f"{w} kart: güvenli ödeme adımı açıldı", pg.is_visible(".bm-pay") and "iyzico" in pg.inner_text(".bm-pay"))
+        pg.click("[data-b=kartok]"); W(700)
+        o=E("AZ.S.orders[0]"); ok(f"{w} kartla sipariş verildi, ödendi", o["pay"]=="kart" and o["paid"] and o["payProvider"]=="iyzico" and "#siparis/" in pg.url)
+        ok(f"{w} durum adı Hazırlanıyor; 2. adım Kargoya verildi", "Kargoya verildi" in pg.inner_text("#bMain"))
+        E("AZ.S.bayiAyar={};AZ.save()")
+        # Kuzey: özel insert görmez; özel satış müşteri seçimiyle açılır
+        giris("kuzeymarket","bayi2210")
+        ok(f"{w} Kuzey Yıldız'a özel inserti görmüyor", "Yıldız Gıda'ya özel" not in pg.inner_text("#bMain"))
+        pg.goto(B+"bayi.html#urun/black-burn-enerji-icecegi-1-lt"); W(500); ok(f"{w} Kuzey Black Burn'ü alamıyor", pg.locator(".bu__q [data-b=add]").count()==0)
+        E("AZ.S.ozelSatis['black-burn-enerji-icecegi-1-lt'].musteriler=['AZM-2210'];AZ.save()"); pg.reload(); W(600)
+        ok(f"{w} müşteri seçilince Kuzey alabiliyor", pg.locator(".bu__q [data-b=add]").count()==1)
+        ow=E("document.documentElement.scrollWidth>innerWidth+1"); ok(f"{w} taşma yok", not ow)
+        ok(f"{w} JS hatası yok", not er, er); pg.close()
+    b.close()
+print("\n".join(R))

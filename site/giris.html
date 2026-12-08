@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azem Toptan · Giriş Yap</title>
+<meta name="description" content="Bireysel ve bayi girişi, üyelik.">
+<link rel="icon" href="img/azem-logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1a114d">
+<link rel="stylesheet" href="fa/css/all.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-page="giris">
+<div class="tbar"><div class="wrap tbar__in">
+  <div class="tbar__contact">
+    <a href="#iletisim" class="tbar__it"><span class="tbar__ib"><i class="fa-solid fa-phone"></i></span>0212 706 2936</a>
+    <a href="#iletisim" class="tbar__it"><span class="tbar__ib"><i class="fa-brands fa-whatsapp"></i></span>WhatsApp Sipariş Hattı</a>
+    <a href="#iletisim" class="tbar__mail tbar__ib" aria-label="E-posta: iletisim@azemtoptan.com" title="iletisim@azemtoptan.com"><i class="fa-regular fa-envelope"></i><span>E-posta</span></a>
+  </div>
+  <div class="tbar__right">
+    <a href="#ticari" class="tbar__opt"><i class="fa-solid fa-store"></i>Bayi Alanı</a><a href="#kargo-takip" class="tbar__opt"><i class="fa-solid fa-truck-fast"></i>Kargo Takip</a><a href="#sss" class="tbar__opt"><i class="fa-regular fa-circle-question"></i>Yardım</a>
+    <span class="tbar__soc"><a href="#anasayfa" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#anasayfa" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#anasayfa" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a><a href="#anasayfa" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></span>
+  </div>
+</div></div>
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-top">
+    <a class="hdr-logo" href="#anasayfa" aria-label="Azem Toptan ana sayfa"><img src="img/azem-logo.svg" alt="Azem Toptan" width="114" height="44"></a>
+    <div class="hsearch" role="search">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <label class="sr" for="q">Ürün, marka veya ürün kodu ara</label>
+      <input id="q" type="search" placeholder="Ürün, marka veya ürün kodu ara" autocomplete="off">
+      <button data-act="searchall" type="button">Ara</button>
+      <div class="search__res" id="qres" role="listbox"></div>
+    </div>
+    <div class="hdr-acts">
+      <div class="modesw modesw--top" role="tablist" aria-label="Alışveriş türü">
+      <span class="modesw__knob" aria-hidden="true"></span>
+      <button role="tab" data-act="mode" data-v="bireysel"><i class="fa-solid fa-user"></i>Bireysel</button>
+      <button role="tab" data-act="mode" data-v="ticari"><i class="fa-solid fa-store"></i>Ticari</button>
+    </div>
+      <button class="hact" data-act="account" id="accBtn"></button>
+      <button class="hact hact--fav" data-act="list" data-v="fav" id="favBtn" aria-label="Favorilerim"></button>
+      <button class="hact hact--cart" data-act="go" data-v="sepet" id="cartBtn" aria-label="Sepetim"></button>
+    </div>
+  </div>
+  <div class="hdr-nav"><div class="wrap hdr-nav__in">
+    <nav class="cnav" id="hdrNav" aria-label="Kategoriler"></nav>
+    <div class="qnav" id="hdrQuick"></div>
+    <div class="modesw modesw--nav" role="tablist" aria-label="Alışveriş türü">
+      <span class="modesw__knob" aria-hidden="true"></span>
+      <button role="tab" data-act="mode" data-v="bireysel"><i class="fa-solid fa-user"></i>Bireysel</button>
+      <button role="tab" data-act="mode" data-v="ticari"><i class="fa-solid fa-store"></i>Ticari</button>
+    </div>
+  </div></div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer"><div class="wrap">
+  <div class="foot-top">
+    <a class="foot-logo" href="#anasayfa" aria-label="Azem Toptan ana sayfa"><img src="img/azem-logo.svg" width="139" height="54" alt="Azem Toptan"></a>
+    <div class="foot-soc" role="group" aria-label="Bizi takip edin">
+      <a href="#anasayfa" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#anasayfa" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#anasayfa" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a><a href="#anasayfa" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <div class="foot-app" role="group" aria-label="Uygulamayı indir">
+      <a class="app-btn" href="#anasayfa" aria-label="App Store'dan indir"><i class="fa-brands fa-apple"></i><span class="app-btn__tx"><span class="app-btn__pre">İndir</span><span class="app-btn__store">App Store</span></span></a>
+      <a class="app-btn" href="#anasayfa" aria-label="Google Play'den indir"><i class="fa-brands fa-google-play"></i><span class="app-btn__tx"><span class="app-btn__pre">İndir</span><span class="app-btn__store">Google Play</span></span></a>
+    </div>
+  </div>
+  <nav class="foot-links foot-links--corp" aria-label="Kurumsal ve yardım">
+    <a href="#hakkimizda">Hakkımızda</a><span class="sep"></span><a href="#kampanyalar">Kampanyalar</a><span class="sep"></span><a href="#puanli-urunler">Puan Programı</a><span class="sep"></span><a href="#hizli-siparis">Hızlı Sipariş</a><span class="sep"></span><a href="#kargo-bolge-ucretleri">Kargo ve Teslimat</a><span class="sep"></span><a href="#odeme-guvenligi">Ödeme Güvenliği</a><span class="sep"></span><a href="#iletisim">İletişim</a><span class="sep"></span><a href="#iade-talep">Nasıl Kolay İade Yaparım?</a><span class="sep"></span><a href="#sss">S.S.S.</a>
+  </nav>
+  <nav class="foot-links foot-links--legal" aria-label="Yasal">
+    <a href="#cerez-politikasi">Çerez Politikası</a><span class="sep"></span><a href="#uyelik-sozlesmesi">Üyelik Sözleşmesi</a><span class="sep"></span><a href="#mesafeli-satis-sozlesmesi">Mesafeli Satış Sözleşmesi</a><span class="sep"></span><a href="#kvkk">KVKK</a><span class="sep"></span><a href="#gizlilik-politikasi">Gizlilik Politikası</a><span class="sep"></span><a href="#iptal-iade-kosullari">İptal ve İade</a>
+  </nav>
+  <div class="foot-bottom">
+    <span>© 2027 <b>Azem Toptan</b> · Toptan Alışverişin Adresi</span>
+    <div class="pay-logos" aria-label="Ödeme yöntemleri">
+      <svg viewBox="0 0 108.473 50.022" role="img" aria-label="troy"><use href="img/odeme.svg#troy"></use></svg>
+      <svg viewBox="0 0 24 7.751" role="img" aria-label="Visa"><use href="img/odeme.svg#visa"></use></svg>
+      <svg viewBox="0 0 24 14.831" role="img" aria-label="Mastercard"><use href="img/odeme.svg#mastercard"></use></svg>
+      <svg viewBox="0 0 134 22.911" role="img" aria-label="PayTR"><use href="img/odeme.svg#paytr"></use></svg>
+      <svg class="pay-logo--badge" viewBox="0 0 24 24" role="img" aria-label="American Express"><use href="img/odeme.svg#americanexpress"></use></svg>
+    </div>
+    <a class="foot-sign" href="#anasayfa"><span class="gw-code">&lt;/&gt;</span> Gavia Works</a>
+  </div>
+</div></footer>
+<button class="to-top" id="toTop" data-act="totop" aria-label="Yukarı çık"><i class="fa-solid fa-chevron-up"></i></button>
+
+<nav class="bnav" aria-label="Alt menü">
+  <button data-act="go" data-v="anasayfa" data-nav="anasayfa"><i class="fa-solid fa-house"></i>Ana Sayfa</button>
+  <button data-act="cats"><i class="fa-solid fa-table-cells-large"></i>Kategoriler</button>
+  <button data-act="go" data-v="sepet" data-nav="sepet"><i class="fa-solid fa-basket-shopping"></i><span class="cnt" id="bcnt" hidden>0</span>Sepet</button>
+  <button data-act="account" data-nav="hesabim"><i class="fa-solid fa-user"></i>Hesabım</button>
+  <button data-act="menu"><i class="fa-solid fa-ellipsis"></i>Menü</button>
+</nav>
+
+<div class="scrim" id="scrim" data-act="closeall"></div>
+<aside class="drawer" id="drawer" aria-label="Menü">
+  <div class="drawer__h"><b id="drawerT">Menü</b><button class="x" data-act="closeall" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="drawer__b" id="drawerB"></div>
+</aside>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="scrim on" data-act="closemodal"></div><div class="modal__c" id="modalC"></div></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="iller.js"></script>
+<script src="legal.js"></script>
+<script src="kurumsal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,551 @@
+openapi: 3.1.0
+info:
+  title: Azem Toptan API
+  version: "1.0.0-v7"
+  description: |
+    Bireysel site, Bayi Platformu, mobil uygulama (ileride), kargo kullanıcısı ve yönetim paneli aynı API'yi kullanır.
+    Veritabanı: `backend/schema.sql`. İş kuralları: `docs/02-is-kurallari.md`, `docs/09-bayi-platformu.md`.
+
+    Kurallar
+    - Bütün hesaplar (fiyat, sınır, kargo, puan, hediye, KDV, kazanç) SUNUCUDA yapılır; istemci yalnız gösterir.
+    - Tutarlar TL, KDV dahil (`fiyat`); KDV hariç değer ayrıca `haric` alanında döner. Gösterim seçimi `GET /ayarlar/bayi` › `kdvGosterim`.
+    - Bayi fiyatları yalnız oturumdaki bayi için hesaplanır; bir bayi başka bir bayinin özel fiyatını hiçbir uçtan alamaz.
+    - Kimlik: kısa ömürlü erişim belirteci (Bearer, 15 dk) + httpOnly yenileme çerezi. Her oturum `oturumlar` tablosunda.
+    - Hata gövdesi: `{ "kod": "SINIR_ASIMI", "mesaj": "…", "alanlar": { … } }`.
+servers:
+  - url: https://api.azemtoptan.com/v1
+  - url: https://test-api.azemtoptan.com/v1
+security:
+  - bearer: []
+tags:
+  - name: Kimlik
+  - name: Katalog
+  - name: Bayi Platformu
+  - name: Sepet ve sipariş
+  - name: Ödeme
+  - name: Kargo kullanıcısı
+  - name: Panel · Katalog ve fiyat
+  - name: Panel · Bayi yönetimi
+  - name: Panel · Insert
+  - name: Panel · Sipariş ve stok
+  - name: Panel · Ayarlar ve rapor
+
+paths:
+  # ------------------------------------------------------------------ Kimlik
+  /auth/bireysel:
+    post:
+      tags: [Kimlik]
+      security: []
+      summary: Bireysel giriş (e-posta + şifre)
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/GirisIstek' } } } }
+      responses: { '200': { $ref: '#/components/responses/Oturum' }, '401': { $ref: '#/components/responses/Hata' } }
+  /auth/bayi:
+    post:
+      tags: [Kimlik]
+      security: []
+      summary: Bayi Platformu girişi (kullanıcı adı veya bayi kodu + şifre)
+      description: Engelli, kilitli ya da onay bekleyen hesap 403 alır. 5 hatalı denemede hesap 15 dk kilitlenir. Geçici şifreyle girişte `sifreDegistir=true` döner.
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/GirisIstek' } } } }
+      responses: { '200': { $ref: '#/components/responses/Oturum' }, '401': { $ref: '#/components/responses/Hata' }, '403': { $ref: '#/components/responses/Hata' } }
+  /auth/kargo:
+    post:
+      tags: [Kimlik]
+      security: []
+      summary: Kargo kullanıcısı girişi (KRG-## + şifre)
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/GirisIstek' } } } }
+      responses: { '200': { $ref: '#/components/responses/Oturum' } }
+  /auth/panel:
+    post:
+      tags: [Kimlik]
+      security: []
+      summary: Panel girişi (e-posta + şifre + e-posta kodu)
+      requestBody: { required: true, content: { application/json: { schema: { allOf: [ { $ref: '#/components/schemas/GirisIstek' }, { type: object, properties: { kod: { type: string } } } ] } } } }
+      responses: { '200': { $ref: '#/components/responses/Oturum' } }
+  /auth/yenile:
+    post: { tags: [Kimlik], security: [], summary: Erişim belirtecini yenile (çerezdeki yenileme belirteciyle), responses: { '200': { $ref: '#/components/responses/Oturum' } } }
+  /auth/cikis:
+    post: { tags: [Kimlik], summary: Bu oturumu kapat, responses: { '204': { description: Kapatıldı } } }
+  /bayi/sifre:
+    put:
+      tags: [Kimlik]
+      summary: Bayi şifre değişimi (en az 8, harf + rakam); diğer bütün oturumları kapatır
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [eski, yeni], properties: { eski: { type: string }, yeni: { type: string, minLength: 8 } } } } } }
+      responses: { '204': { description: Değişti }, '422': { $ref: '#/components/responses/Hata' } }
+  /bayi/sifre-talebi:
+    post:
+      tags: [Kimlik]
+      security: []
+      summary: Şifremi unuttum (bayi kodu + kayıtlı telefon) → panelde Şifre talepleri
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [bayiKodu, telefon], properties: { bayiKodu: { type: string, pattern: '^AZM-\d{4}$' }, telefon: { type: string } } } } } }
+      responses: { '202': { description: Alındı (eşleşme sonucu açıklanmaz) } }
+
+  # ------------------------------------------------------------------ Katalog (herkese açık)
+  /kategoriler:
+    get: { tags: [Katalog], security: [], summary: Kategori ağacı, responses: { '200': { description: OK, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Kategori' } } } } } } }
+  /urunler:
+    get:
+      tags: [Katalog]
+      security: []
+      summary: Ürün listesi (bireysel liste fiyatı)
+      parameters:
+        - { name: kategori, in: query, schema: { type: integer } }
+        - { name: q, in: query, description: Ad, marka, barkod veya stok kodu, schema: { type: string } }
+        - { name: sayfa, in: query, schema: { type: integer, default: 1 } }
+        - { name: boy, in: query, schema: { type: integer, default: 48 } }
+      responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/UrunSayfa' } } } } }
+  /urunler/{id}:
+    get: { tags: [Katalog], security: [], summary: Ürün detayı, parameters: [ { $ref: '#/components/parameters/UrunId' } ], responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Urun' } } } } } }
+  /ayarlar/site:
+    get: { tags: [Katalog], security: [], summary: Site sabitleri (kargo, sınır, teslimat, ödeme, puan) tek pakette, responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Bayi Platformu
+  /ayarlar/bayi:
+    get:
+      tags: [Bayi Platformu]
+      summary: Bayi Platformu gösterim ve ödeme ayarları (panel › Site Ayarları › Bayi Platformu)
+      responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/BayiAyar' } } } } }
+  /bayi/ana:
+    get:
+      tags: [Bayi Platformu]
+      summary: Ana ekran tek pakette
+      description: |
+        özet (sonSiparisTutari, buAyToplam, sonSiparisTarihi, aktifKampanya, yeniUrun, kalanLimit) ·
+        gunlukInsertler, haftalikInsertler, ozelKampanyalar (müşteriye/gruba özel) · raylar: gununFirsatlari, yeniGelenler,
+        osfGuncellenenler, onerilenler (alım geçmişi), enCokSatilan, populer, favoriler · sonSiparisler, tekrarSiparis.
+      responses: { '200': { description: OK } }
+  /bayi/katalog:
+    get:
+      tags: [Bayi Platformu]
+      summary: Dijital mağaza (raf) listesi, bayiye özel fiyatlı
+      parameters:
+        - { name: raf, in: query, schema: { type: string, enum: [icecek, gida, atistirmalik, temizlik, ambalaj, bakim, market, yeni] } }
+        - { name: alt, in: query, schema: { type: string } }
+        - { name: q, in: query, schema: { type: string } }
+        - { name: sirala, in: query, schema: { type: string, enum: [onerilen, kazanc, ucuz, yeni, ad] } }
+        - { name: stokta, in: query, schema: { type: boolean } }
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/BayiUrun' } } } } } }
+  /bayi/urunler/{id}:
+    get: { tags: [Bayi Platformu], summary: Bayi ürün sayfası (birim tablosu, alternatifler, son alım), parameters: [ { $ref: '#/components/parameters/UrunId' } ], responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/BayiUrun' } } } } } }
+  /bayi/kod/{kod}:
+    get: { tags: [Bayi Platformu], summary: Barkod veya stok kodundan ürün (hızlı sipariş, kamera ile okuma), parameters: [ { name: kod, in: path, required: true, schema: { type: string } } ], responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/BayiUrun' } } } }, '404': { $ref: '#/components/responses/Hata' } } }
+  /bayi/insertler:
+    get:
+      tags: [Bayi Platformu]
+      summary: Bayiye açık ve yayındaki insertler
+      parameters: [ { name: tur, in: query, schema: { type: string, enum: [gunluk, haftalik] } } ]
+      responses: { '200': { description: OK, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Insert' } } } } } }
+  /bayi/insertler/{id}/gorsel:
+    get:
+      tags: [Bayi Platformu]
+      summary: Paylaşım görseli (PNG) · yüklenen görsel ya da sunucunun ürünlerden çizdiği afiş
+      parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ]
+      responses: { '200': { description: PNG, content: { image/png: {} } } }
+  /bayi/insertler/{id}/olay:
+    post:
+      tags: [Bayi Platformu]
+      summary: Görüntülenme / ürün tıklaması / paylaşım sayacı
+      parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ]
+      requestBody: { content: { application/json: { schema: { type: object, properties: { olay: { type: string, enum: [goruntule, tikla, paylas, indir] }, urunId: { type: string } } } } } }
+      responses: { '204': { description: Kaydedildi } }
+  /bayi/sepet:
+    get: { tags: [Sepet ve sipariş], summary: Sunucu sepeti + doğrulama, responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/SepetOzet' } } } } } }
+    put:
+      tags: [Sepet ve sipariş]
+      summary: Sepeti yaz (satır ekle / güncelle / sil). Özel satış, stok ve sınır kontrolü yapılır.
+      requestBody: { required: true, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/SepetSatir' } } } } }
+      responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/SepetOzet' } } } }, '422': { $ref: '#/components/responses/Hata' } }
+  /bayi/sepet/excel:
+    post:
+      tags: [Sepet ve sipariş]
+      summary: Excel / CSV ile sipariş (barkod veya stok kodu + miktar) → önizleme satırları
+      requestBody: { required: true, content: { multipart/form-data: { schema: { type: object, properties: { dosya: { type: string, format: binary } } } } } }
+      responses: { '200': { description: OK } }
+  /bayi/sepet/firsatlar:
+    get:
+      tags: [Sepet ve sipariş]
+      summary: Bayi sepetinde gösterilecek fırsat ürünleri
+      description: |
+        Ayar `sepet_firsat.bayi`. Kaynak karma / otomatik / elle. Otomatik = bayiye açık, yayındaki insert fırsatları (indirim oranına göre) +
+        müşteriye özel fiyatlı ürünler. Sepettekiler, stokta olmayanlar (ayara göre) ve özel satış koşulu bayiye açık olmayanlar çıkarılır.
+      responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/SepetFirsat' } } } } }
+  /sepet/firsatlar:
+    get:
+      tags: [Sepet ve sipariş]
+      security: []
+      summary: Bireysel sepette gösterilecek fırsat ürünleri
+      description: Ayar `sepet_firsat.bireysel`. Otomatik = indirimli ürünler (eski fiyatı olan), indirim oranına göre. `kargoEsik` açıksa ve sepet ücretsiz kargo eşiğinin altındaysa `kargoKalan` döner ve açığı kapatan ilk iki ürün öne alınır.
+      parameters: [ { name: sepet, in: query, description: 'Giriş yapmamış ziyaretçi için sepet (urunId:cesit:adet,…)', schema: { type: string } } ]
+      responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/SepetFirsat' } } } } }
+  /sepet/firsatlar/olay:
+    post:
+      tags: [Sepet ve sipariş]
+      security: []
+      summary: Sepet fırsatı sayacı (gösterim / sepete ekleme)
+      requestBody: { content: { application/json: { schema: { type: object, required: [kanal, olay], properties: { kanal: { type: string, enum: [bireysel, bayi] }, olay: { type: string, enum: [gosterim, ekleme] }, urunId: { type: string } } } } } }
+      responses: { '204': { description: Kaydedildi } }
+  /bayi/siparisler:
+    get: { tags: [Sepet ve sipariş], summary: Bayinin siparişleri, parameters: [ { name: durum, in: query, schema: { type: string, enum: [tum, acik, teslim, sorun] } } ], responses: { '200': { description: OK, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Siparis' } } } } } } }
+    post:
+      tags: [Sepet ve sipariş]
+      summary: Sepetten sipariş oluştur
+      description: |
+        Fatura bilgisi eksikse 422 (FATURA_EKSIK). Cari ödemede limit kontrolü. Kart ödemesinde sipariş "ödeme bekliyor" olarak açılır ve
+        `odeme.yonlendirme` döner; sipariş sağlayıcının onay bildirimiyle (`/odeme/{saglayici}/bildirim`) kesinleşir.
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/SiparisIstek' } } } }
+      responses: { '201': { description: Oluştu, content: { application/json: { schema: { $ref: '#/components/schemas/SiparisSonuc' } } } }, '422': { $ref: '#/components/responses/Hata' } }
+  /bayi/siparisler/{no}:
+    get: { tags: [Sepet ve sipariş], summary: Sipariş detayı ve durum çizelgesi (bayiye görünen adlarla), parameters: [ { $ref: '#/components/parameters/SiparisNo' } ], responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Siparis' } } } } } }
+  /bayi/siparisler/{no}/tekrar:
+    post: { tags: [Sepet ve sipariş], summary: Siparişteki ürünleri güncel fiyatla sepete ekle, parameters: [ { $ref: '#/components/parameters/SiparisNo' } ], responses: { '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/SepetOzet' } } } } } }
+  /bayi/son-aldiklarim:
+    get: { tags: [Bayi Platformu], summary: Son alınan ürünler (kaç kez, son miktar), responses: { '200': { description: OK } } }
+  /bayi/favoriler:
+    get: { tags: [Bayi Platformu], summary: Favoriler, responses: { '200': { description: OK } } }
+  /bayi/favoriler/{urunId}:
+    put: { tags: [Bayi Platformu], summary: Favoriye ekle, parameters: [ { name: urunId, in: path, required: true, schema: { type: string } } ], responses: { '204': { description: OK } } }
+    delete: { tags: [Bayi Platformu], summary: Favoriden çıkar, parameters: [ { name: urunId, in: path, required: true, schema: { type: string } } ], responses: { '204': { description: OK } } }
+  /bayi/stok-bildirimi/{urunId}:
+    put: { tags: [Bayi Platformu], summary: Gelince haber ver, parameters: [ { name: urunId, in: path, required: true, schema: { type: string } } ], responses: { '204': { description: OK } } }
+    delete: { tags: [Bayi Platformu], summary: Vazgeç, parameters: [ { name: urunId, in: path, required: true, schema: { type: string } } ], responses: { '204': { description: OK } } }
+  /bayi/kazanc:
+    get: { tags: [Bayi Platformu], summary: Kazanç ekranı (dönem alımlarının ÖSF ile tahmini brüt kazancı), parameters: [ { name: donem, in: query, schema: { type: string, enum: [ay, onceki-ay, 90-gun] } } ], responses: { '200': { description: OK } } }
+  /bayi/cari:
+    get: { tags: [Bayi Platformu], summary: Limit, vade, bakiye, ekstre, responses: { '200': { description: OK } } }
+  /bayi/faturalar:
+    get: { tags: [Bayi Platformu], summary: Dijital faturalar (e-Fatura / e-Arşiv PDF bağlantısı), responses: { '200': { description: OK } } }
+  /bayi/bildirimler:
+    get: { tags: [Bayi Platformu], summary: Bildirimler (kampanya, fiyat, stok, sipariş), responses: { '200': { description: OK } } }
+  /bayi/bildirimler/{id}:
+    patch: { tags: [Bayi Platformu], summary: Okundu işaretle, parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ], responses: { '204': { description: OK } } }
+  /bayi/bildirim-tercihleri:
+    put: { tags: [Bayi Platformu], summary: Bildirim türlerini aç / kapat, responses: { '204': { description: OK } } }
+  /bayi/hesap:
+    get: { tags: [Bayi Platformu], summary: İşletme ve fatura bilgileri, alt kullanıcılar, responses: { '200': { description: OK } } }
+    put: { tags: [Bayi Platformu], summary: Fatura bilgilerini güncelle (işlem kaydına yazılır), responses: { '200': { description: OK } } }
+  /bayi/oturumlar:
+    get: { tags: [Bayi Platformu], summary: Açık oturumlar, responses: { '200': { description: OK } } }
+    delete: { tags: [Bayi Platformu], summary: Bu oturum dışındakileri kapat, responses: { '204': { description: OK } } }
+  /bayi/oturumlar/{id}:
+    delete: { tags: [Bayi Platformu], summary: Bir oturumu kapat, parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ], responses: { '204': { description: OK } } }
+  /bayi/islem-kaydi:
+    get: { tags: [Bayi Platformu], summary: Hesap ve işlem kaydı, responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Ödeme (iyzico / PayTR)
+  /odeme/{saglayici}/baslat:
+    post:
+      tags: [Ödeme]
+      summary: Sağlayıcıda ödeme formu / token oluştur (sunucudan sunucuya)
+      parameters: [ { $ref: '#/components/parameters/Saglayici' } ]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [siparisNo], properties: { siparisNo: { type: string }, taksit: { type: integer, default: 1 } } } } } }
+      responses: { '200': { description: Yönlendirme, content: { application/json: { schema: { type: object, properties: { yonlendirme: { type: string, format: uri }, iframeToken: { type: string } } } } } } }
+  /odeme/{saglayici}/bildirim:
+    post:
+      tags: [Ödeme]
+      security: []
+      summary: Sağlayıcının sonuç bildirimi (callback / webhook)
+      description: İmza (iyzico) ya da hash (PayTR) doğrulanmadan işlem yapılmaz. Aynı bildirim iki kez gelirse tek kez işlenir. Onayda sipariş `odendi=true`, stok düşer, bayiye bildirim gider.
+      parameters: [ { $ref: '#/components/parameters/Saglayici' } ]
+      responses: { '200': { description: OK (PayTR "OK" metni bekler) } }
+  /panel/odemeler/{id}/iade:
+    post: { tags: [Ödeme], summary: Kart iadesi (tam / kısmi), parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ], responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Kargo kullanıcısı
+  /kargo/teslimatlar:
+    get: { tags: [Kargo kullanıcısı], summary: Bölgedeki teslimatlar (fiyat ve üye bilgisi dönmez), responses: { '200': { description: OK } } }
+  /kargo/teslimatlar/{no}/durum:
+    patch:
+      tags: [Kargo kullanıcısı]
+      summary: Teslim alındı / Dağıtımda / Teslim edildi (teslim alan) / Sorunlu (neden)
+      parameters: [ { $ref: '#/components/parameters/SiparisNo' } ]
+      responses: { '200': { description: OK } }
+  /kargo/cikis:
+    post: { tags: [Kargo kullanıcısı], summary: Bölge çıkış onayı → Dağıtımda, responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Panel · Katalog ve fiyat
+  /panel/urunler:
+    get: { tags: [Panel · Katalog ve fiyat], summary: Ürün listesi (süzgeç, sayfalama), responses: { '200': { description: OK } } }
+    post: { tags: [Panel · Katalog ve fiyat], summary: Ürün oluştur, requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/Urun' } } } }, responses: { '201': { description: OK } } }
+  /panel/urunler/{id}:
+    put: { tags: [Panel · Katalog ve fiyat], summary: Ürün güncelle (ÖSF, ÖSF birimi, özel satış koşulu dahil), parameters: [ { $ref: '#/components/parameters/UrunId' } ], requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/Urun' } } } }, responses: { '200': { description: OK } } }
+  /panel/urunler/excel/onizle:
+    post:
+      tags: [Panel · Katalog ve fiyat]
+      summary: Excel önizleme (yeni / güncellenecek / hatalı satırlar)
+      description: 25 sütunlu panel şablonu ya da sitenin 11 sütunlu şablonu. Barkod veya stok kodu eşleşme anahtarı. ≈2.000 satır tek dosyada.
+      requestBody: { required: true, content: { multipart/form-data: { schema: { type: object, properties: { dosya: { type: string, format: binary }, anahtar: { type: string, enum: [barkod, stok_kodu] }, eslem: { type: object } } } } } }
+      responses: { '200': { description: OK } }
+  /panel/urunler/excel/uygula:
+    post: { tags: [Panel · Katalog ve fiyat], summary: Önizlenen aktarımı uygula (fiyat ve ÖSF değişimi fiyat geçmişine yazılır), responses: { '200': { description: OK } } }
+  /panel/fiyatlar:
+    get:
+      tags: [Panel · Katalog ve fiyat]
+      summary: Fiyat ve ÖSF tablosu (liste, gruba göre ticari alış, ÖSF, kazanç)
+      parameters: [ { name: grup, in: query, schema: { type: string } }, { name: suzgec, in: query, schema: { type: string, enum: [tumu, yeni-osf, dusuk-kar] } } ]
+      responses: { '200': { description: OK } }
+    patch:
+      tags: [Panel · Katalog ve fiyat]
+      summary: Toplu liste fiyatı / ÖSF / ÖSF birimi güncelle
+      requestBody: { required: true, content: { application/json: { schema: { type: array, items: { type: object, required: [urunId], properties: { urunId: { type: string }, liste: { type: number }, osf: { type: number }, osfBirim: { type: string, enum: [adet, paket] } } } } } } }
+      responses: { '200': { description: OK } }
+  /panel/fiyat-gecmisi:
+    get: { tags: [Panel · Katalog ve fiyat], summary: Silinemez fiyat geçmişi, parameters: [ { name: urunId, in: query, schema: { type: string } }, { name: cariId, in: query, schema: { type: string, format: uuid } } ], responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Panel · Bayi yönetimi
+  /panel/musteri-gruplari:
+    get: { tags: [Panel · Bayi yönetimi], summary: Gruplar, responses: { '200': { description: OK, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/MusteriGrubu' } } } } } } }
+    post: { tags: [Panel · Bayi yönetimi], summary: Grup oluştur, requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/MusteriGrubu' } } } }, responses: { '201': { description: OK } } }
+  /panel/musteri-gruplari/{id}:
+    put: { tags: [Panel · Bayi yönetimi], summary: Grup iskontosu / kategoriye özel oran (fiyat geçmişine yazılır), parameters: [ { name: id, in: path, required: true, schema: { type: string } } ], responses: { '200': { description: OK } } }
+  /panel/bayiler:
+    get: { tags: [Panel · Bayi yönetimi], summary: Ticari müşteriler (hesap, başvuru, kilitli, engelli süzgeçleri), responses: { '200': { description: OK } } }
+  /panel/bayiler/{cariId}/hesap:
+    post:
+      tags: [Panel · Bayi yönetimi]
+      summary: Bayi hesabı aç / geçici şifre üret (bayi kodu + kullanıcı adı + grup; şifre bir kez döner, SMS ve e-postayla gider)
+      parameters: [ { $ref: '#/components/parameters/CariId' } ]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [bayiKodu, kullaniciAdi], properties: { bayiKodu: { type: string, pattern: '^AZM-\d{4}$' }, kullaniciAdi: { type: string, pattern: '^[a-z0-9._-]{4,20}$' }, grupId: { type: string }, limit: { type: number }, vade: { type: integer }, sms: { type: boolean }, eposta: { type: boolean } } } } } }
+      responses: { '200': { description: OK } }
+  /panel/bayiler/{cariId}/grup:
+    put: { tags: [Panel · Bayi yönetimi], summary: Müşteri grubunu değiştir, parameters: [ { $ref: '#/components/parameters/CariId' } ], responses: { '200': { description: OK } } }
+  /panel/bayiler/{cariId}/ozel-fiyatlar:
+    get: { tags: [Panel · Bayi yönetimi], summary: Müşteriye özel fiyatlar, parameters: [ { $ref: '#/components/parameters/CariId' } ], responses: { '200': { description: OK } } }
+    put:
+      tags: [Panel · Bayi yönetimi]
+      summary: Özel fiyat yaz / kaldır (yalnız bu müşteri; fiyat geçmişi + bayiye bildirim)
+      parameters: [ { $ref: '#/components/parameters/CariId' } ]
+      requestBody: { content: { application/json: { schema: { type: array, items: { type: object, properties: { urunId: { type: string }, fiyat: { type: [number, 'null'] } } } } } } }
+      responses: { '200': { description: OK } }
+  /panel/bayiler/{cariId}/engel:
+    patch: { tags: [Panel · Bayi yönetimi], summary: Engelle / engeli kaldır (oturumları düşürür), parameters: [ { $ref: '#/components/parameters/CariId' } ], responses: { '200': { description: OK } } }
+  /panel/bayiler/{cariId}/oturumlar:
+    get: { tags: [Panel · Bayi yönetimi], summary: Açık oturumlar ve işlem kaydı, parameters: [ { $ref: '#/components/parameters/CariId' } ], responses: { '200': { description: OK } } }
+    delete: { tags: [Panel · Bayi yönetimi], summary: Bütün oturumları kapat, parameters: [ { $ref: '#/components/parameters/CariId' } ], responses: { '204': { description: OK } } }
+  /panel/sifre-talepleri:
+    get: { tags: [Panel · Bayi yönetimi], summary: Bayi şifre talepleri, responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Panel · Insert
+  /panel/insertler:
+    get: { tags: [Panel · Insert], summary: Insertler (tür, durum süzgeci), responses: { '200': { description: OK, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Insert' } } } } } } }
+    post: { tags: [Panel · Insert], summary: Insert oluştur (taslak ya da yayın), requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/InsertYaz' } } } }, responses: { '201': { description: OK } } }
+  /panel/insertler/{id}:
+    put: { tags: [Panel · Insert], summary: Güncelle / yayına al / yayından kaldır, parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ], requestBody: { content: { application/json: { schema: { $ref: '#/components/schemas/InsertYaz' } } } }, responses: { '200': { description: OK } } }
+    delete: { tags: [Panel · Insert], summary: Sil, parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ], responses: { '204': { description: OK } } }
+  /panel/insertler/{id}/gorsel:
+    post: { tags: [Panel · Insert], summary: WhatsApp görseli yükle (en fazla 3 MB), parameters: [ { name: id, in: path, required: true, schema: { type: string, format: uuid } } ], requestBody: { content: { multipart/form-data: { schema: { type: object, properties: { dosya: { type: string, format: binary } } } } } }, responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Panel · Sipariş ve stok
+  /panel/siparisler:
+    get: { tags: [Panel · Sipariş ve stok], summary: Siparişler (kanal=site|bayi|panel süzgeci), parameters: [ { name: kanal, in: query, schema: { type: string } }, { name: durum, in: query, schema: { type: string } } ], responses: { '200': { description: OK } } }
+  /panel/siparisler/{no}/durum:
+    patch: { tags: [Panel · Sipariş ve stok], summary: Durum değiştir (adım sırası sunucuda), parameters: [ { $ref: '#/components/parameters/SiparisNo' } ], responses: { '200': { description: OK } } }
+  /panel/siparisler/kargoya-aktar:
+    post: { tags: [Panel · Sipariş ve stok], summary: Kargo API'ye gönder (hata halinde kuyruk), responses: { '200': { description: OK } } }
+  /panel/stok:
+    patch: { tags: [Panel · Sipariş ve stok], summary: Hızlı stok güncelleme / stok hareketi, responses: { '200': { description: OK } } }
+  /panel/stok-talepleri:
+    get: { tags: [Panel · Sipariş ve stok], summary: Gelince haber ver talepleri, responses: { '200': { description: OK } } }
+  /panel/stok-senkron:
+    post: { tags: [Panel · Sipariş ve stok], summary: Firmanın mevcut programından elle eşitleme (bağlantı yazılım sonrası kurulur), responses: { '202': { description: Kuyruğa alındı } } }
+  /panel/iadeler:
+    get: { tags: [Panel · Sipariş ve stok], summary: İade ve değişim talepleri, responses: { '200': { description: OK } } }
+
+  # ------------------------------------------------------------------ Panel · Ayarlar ve rapor
+  /panel/ayarlar/{anahtar}:
+    get: { tags: [Panel · Ayarlar ve rapor], summary: Ayar oku, parameters: [ { $ref: '#/components/parameters/AyarAnahtar' } ], responses: { '200': { description: OK } } }
+    put: { tags: [Panel · Ayarlar ve rapor], summary: Ayar yaz (kritik ayarlar e-posta kodu ister, denetime önce / sonra yazılır), parameters: [ { $ref: '#/components/parameters/AyarAnahtar' } ], responses: { '200': { description: OK } } }
+  /panel/raporlar/{tur}:
+    get:
+      tags: [Panel · Ayarlar ve rapor]
+      summary: Sistem raporu
+      parameters:
+        - { name: tur, in: path, required: true, schema: { type: string, enum: [satis, kategori, urun, uye, kupon, teslimat, bayi, sepet_firsat] } }
+        - { name: donem, in: query, schema: { type: string, enum: ['1', '7', '30', ay] } }
+        - { name: bicim, in: query, schema: { type: string, enum: [json, csv, xlsx] } }
+      responses: { '200': { description: OK } }
+  /panel/denetim:
+    get: { tags: [Panel · Ayarlar ve rapor], summary: Denetim izi, responses: { '200': { description: OK } } }
+
+components:
+  securitySchemes:
+    bearer: { type: http, scheme: bearer, bearerFormat: JWT }
+  parameters:
+    UrunId: { name: id, in: path, required: true, schema: { type: string } }
+    SiparisNo: { name: no, in: path, required: true, schema: { type: string, pattern: '^AZ\d{6}-\d{4}$' } }
+    CariId: { name: cariId, in: path, required: true, schema: { type: string, format: uuid } }
+    Saglayici: { name: saglayici, in: path, required: true, schema: { type: string, enum: [iyzico, paytr] } }
+    AyarAnahtar: { name: anahtar, in: path, required: true, schema: { type: string, enum: [site, bayi_platformu, sepet_firsat, siparis_sinir, kargo, odeme, teslimat, puan, uyelik, stok_senkron] } }
+  responses:
+    Oturum:
+      description: Giriş başarılı
+      content: { application/json: { schema: { type: object, properties: { erisim: { type: string }, sure: { type: integer, example: 900 }, sifreDegistir: { type: boolean }, kullanici: { type: object } } } } }
+    Hata:
+      description: Hata
+      content: { application/json: { schema: { $ref: '#/components/schemas/Hata' } } }
+  schemas:
+    Hata:
+      type: object
+      required: [kod, mesaj]
+      properties: { kod: { type: string, examples: [SINIR_ASIMI, FATURA_EKSIK, LIMIT_YETERSIZ, OZEL_SATIS, STOK_YOK, HESAP_ENGELLI] }, mesaj: { type: string }, alanlar: { type: object } }
+    GirisIstek:
+      type: object
+      required: [kimlik, sifre]
+      properties: { kimlik: { type: string, description: 'e-posta | kullanıcı adı | AZM-#### | KRG-##' }, sifre: { type: string }, beniHatirla: { type: boolean } }
+    Kategori:
+      type: object
+      properties: { id: { type: integer }, ad: { type: string }, slug: { type: string }, kdv: { type: number }, alt: { type: array, items: { $ref: '#/components/schemas/Kategori' } } }
+    Cesit:
+      type: object
+      properties: { tip: { type: string, enum: [Adet, Paket, Koli] }, icAdet: { type: integer }, fiyat: { type: number, description: Liste fiyatı KDV dahil } }
+    Urun:
+      type: object
+      properties:
+        id: { type: string }
+        barkod: { type: string }
+        stokKodu: { type: string }
+        ad: { type: string }
+        marka: { type: string }
+        kategoriId: { type: integer }
+        varsayilanCesit: { type: string, enum: [Adet, Paket, Koli] }
+        cesitler: { type: array, items: { $ref: '#/components/schemas/Cesit' } }
+        kdv: { type: number }
+        gramaj: { type: integer }
+        puan: { type: integer }
+        stok: { type: integer }
+        osf: { type: [number, 'null'], description: Önerilen satış fiyatı (KDV dahil, tavsiye) — yalnız panel ve bayi yanıtlarında }
+        osfBirim: { type: string, enum: [adet, paket] }
+        osfGuncellendi: { type: [string, 'null'], format: date }
+        ozelSatis: { type: [object, 'null'], properties: { not: { type: string }, gruplar: { type: array, items: { type: string } }, musteriler: { type: array, items: { type: string, format: uuid } } } }
+    UrunSayfa:
+      type: object
+      properties: { toplam: { type: integer }, sayfa: { type: integer }, urunler: { type: array, items: { $ref: '#/components/schemas/Urun' } } }
+    Fiyat:
+      type: object
+      description: Bayiye özel ticari alış fiyatı (seçili çeşit)
+      properties:
+        dahil: { type: number }
+        haric: { type: number }
+        kdvOrani: { type: number }
+        kaynak: { type: string, enum: [ozel, grup, insert] }
+        insertId: { type: [string, 'null'] }
+        normal: { type: number, description: Insert öncesi fiyat (kaynak=insert ise) }
+        liste: { type: number }
+    Osf:
+      type: object
+      properties:
+        fiyat: { type: number, description: KDV dahil, osfBirim başına }
+        birim: { type: string, enum: [adet, paket] }
+        guncellendi: { type: string, format: date }
+        taze: { type: boolean, description: 'son osfYeniGun gün içinde' }
+        brutKazanc: { type: number, description: 'çeşit başına, KDV hariç' }
+        oran: { type: number, description: '% maliyete göre' }
+    BayiUrun:
+      allOf:
+        - $ref: '#/components/schemas/Urun'
+        - type: object
+          properties:
+            fiyatlar: { type: object, additionalProperties: { $ref: '#/components/schemas/Fiyat' }, description: 'Adet / Paket / Koli' }
+            osfBilgi: { $ref: '#/components/schemas/Osf' }
+            stokDurumu: { type: string, enum: [Stokta, Az kaldı, Temin edilecek] }
+            satilabilir: { type: boolean, description: 'özel satış koşulu müşteriye açık mı' }
+            sinir: { type: object, properties: { enAz: { type: integer }, enFazla: { type: integer } } }
+            alternatifler: { type: array, items: { type: string } }
+            sonAlim: { type: [object, 'null'] }
+    BayiAyar:
+      type: object
+      properties:
+        kdvGosterim: { type: string, enum: [Hariç, Dahil] }
+        osfGoster: { type: boolean }
+        kazancGoster: { type: boolean }
+        osfTarihGoster: { type: boolean }
+        osfYeniGun: { type: integer }
+        osfNot: { type: string }
+        odeme:
+          type: object
+          properties: { kart: { type: boolean }, saglayici: { type: string, enum: [iyzico, PayTR] }, mod: { type: string, enum: [Test, Canlı] }, taksit: { type: boolean }, havale: { type: boolean }, cari: { type: boolean } }
+    Insert:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        tur: { type: string, enum: [gunluk, haftalik] }
+        bolum: { type: string }
+        baslik: { type: string }
+        altBaslik: { type: string }
+        renk: { type: string }
+        gorsel: { type: [string, 'null'] }
+        baslangic: { type: string, format: date-time }
+        bitis: { type: string, format: date-time }
+        durum: { type: string, enum: [Taslak, Planlandı, Yayında, Bitti] }
+        urunler: { type: array, items: { type: object, properties: { urunId: { type: string }, fiyat: { type: number }, limit: { type: integer } } } }
+    InsertYaz:
+      allOf:
+        - $ref: '#/components/schemas/Insert'
+        - type: object
+          properties:
+            gruplar: { type: array, items: { type: string } }
+            musteriler: { type: array, items: { type: string, format: uuid } }
+            otomatikKaldir: { type: boolean }
+            whatsapp: { type: boolean }
+            taslak: { type: boolean }
+    SepetFirsat:
+      type: object
+      properties:
+        aktif: { type: boolean }
+        baslik: { type: string }
+        alt: { type: string }
+        kargoKalan: { type: number, description: 'yalnız bireysel; 0 ise eşik aşılmış ya da kapalı' }
+        urunler:
+          type: array
+          items:
+            allOf:
+              - $ref: '#/components/schemas/Urun'
+              - type: object
+                properties: { neden: { type: string, enum: [elle, indirim, insert, ozel_fiyat] }, indirimOrani: { type: number }, fiyat: { $ref: '#/components/schemas/Fiyat' } }
+    MusteriGrubu:
+      type: object
+      properties: { id: { type: string }, ad: { type: string }, iskonto: { type: number }, kategori: { type: object, additionalProperties: { type: number } }, aciklama: { type: string } }
+    SepetSatir:
+      type: object
+      required: [urunId, cesit, adet]
+      properties: { urunId: { type: string }, cesit: { type: string, enum: [Adet, Paket, Koli] }, adet: { type: integer, minimum: 1 } }
+    SepetOzet:
+      type: object
+      properties:
+        satirlar: { type: array, items: { type: object, properties: { urunId: { type: string }, cesit: { type: string }, adet: { type: integer }, fiyat: { $ref: '#/components/schemas/Fiyat' }, tutar: { type: number }, hata: { type: [string, 'null'] } } } }
+        araToplamHaric: { type: number }
+        kdv: { type: number }
+        araToplam: { type: number }
+        teslimatUcreti: { type: number }
+        toplam: { type: number }
+        tahminiKazanc: { type: number }
+        hediyeler: { type: array, items: { type: object } }
+        odemeYontemleri: { type: array, items: { type: string, enum: [cari, havale, kart] } }
+    SiparisIstek:
+      type: object
+      required: [teslimat, odeme, sozlesme]
+      properties:
+        teslimat: { type: string, enum: [arac, magaza, kargo] }
+        odeme: { type: string, enum: [cari, havale, kart] }
+        taksit: { type: integer, default: 1 }
+        not: { type: string, maxLength: 500 }
+        sozlesme: { type: boolean, const: true }
+    SiparisSonuc:
+      type: object
+      properties:
+        no: { type: string }
+        toplam: { type: number }
+        odeme: { type: [object, 'null'], properties: { saglayici: { type: string }, yonlendirme: { type: string, format: uri } } }
+    Siparis:
+      type: object
+      properties:
+        no: { type: string }
+        tarih: { type: string, format: date-time }
+        kanal: { type: string, enum: [site, bayi, panel] }
+        durum: { type: string, description: Panel durumu }
+        bayiDurumu: { type: string, enum: [Hazırlanıyor, Kargoya verildi, Kargo teslim aldı, Yolda, Teslim edildi, Teslim alındı, Sorun bildirildi] }
+        teslimat: { type: string }
+        odeme: { type: string }
+        odendi: { type: boolean }
+        toplam: { type: number }
+        kalemler: { type: array, items: { type: object } }
+        cizelge: { type: array, items: { type: object, properties: { durum: { type: string }, t: { type: string, format: date-time } } } }
+        takipNo: { type: [string, 'null'] }

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "phmx5ypith6405",
+    "t": "2026-11-28T07:42:00.000Z",
+    "cariId": "c3",
+    "tur": "Kazanım",
+    "puan": 340,
+    "sipNo": "AZ261128-9741",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith7458",
+    "t": "2026-11-27T13:10:00.000Z",
+    "cariId": "c3",
+    "tur": "Kazanım",
+    "puan": 40,
+    "sipNo": "AZ261127-5512",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith6384",
+    "t": "2026-11-20T10:40:00.000Z",
+    "cariId": "c1",
+    "tur": "Kazanım",
+    "puan": 264,
+    "sipNo": "AZ261120-5521",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith1280",
+    "t": "2026-11-15T07:00:00.000Z",
+    "cariId": "c3",
+    "tur": "Kampanya",
+    "puan": 80,
+    "sipNo": "",
+    "not": "Kasım temizlik haftası ek puanı"
+  },
+  {
+    "id": "phmx5ypith2760",
+    "t": "2026-11-12T06:00:00.000Z",
+    "cariId": "c3",
+    "tur": "Kazanım",
+    "puan": 55,
+    "sipNo": "AZ261112-7104",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith7163",
+    "t": "2026-11-11T08:47:00.000Z",
+    "cariId": "c3",
+    "tur": "Kazanım",
+    "puan": 5,
+    "sipNo": "AZ261111-9334",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith8835",
+    "t": "2026-11-09T11:30:00.000Z",
+    "cariId": "c1",
+    "tur": "Kazanım",
+    "puan": 202,
+    "sipNo": "AZ261109-4478",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith5220",
+    "t": "2026-11-04T11:59:00.000Z",
+    "cariId": "c3",
+    "tur": "Kazanım",
+    "puan": 13,
+    "sipNo": "AZ261104-9186",
+    "not": "Teslim edildi"
+  },
+  {
+    "id": "phmx5ypith2066",
+    "t": "2026-10-31T21:00:00.000Z",
+    "cariId": "c3",
+    "tur": "Süresi doldu",
+    "puan": -40,
+    "sipNo": "",
+    "not": "2025 Kasım puanlarının süresi doldu"
+  },
+  {
+    "id": "phmx5ypith6905",
+    "t": "2026-10-31T21:00:00.000Z",
+    "cariId": "c1",
+    "tur": "Süresi doldu",
+    "puan": -120,
+    "sipNo": "",
+    "not": "Süresi dolan puan"
+  },
+  {
+    "id": "phmx5ypith3839",
+    "t": "2026-10-02T07:00:00.000Z",
+    "cariId": "c3",
+    "tur": "Kampanya",
+    "puan": 250,
+    "sipNo": "",
+    "not": "Hoş geldin puanı"
+  },
+  {
+    "id": "phmx5ypith9924",
+    "t": "2026-09-10T07:00:00.000Z",
+    "cariId": "c1",
+    "tur": "Kampanya",
+    "puan": 1500,
+    "sipNo": "",
+    "not": "Bayi yıllık hedef primi"
+  },
+  {
+    "id": "phmx5ypith8607",
+    "t": "2026-09-01T09:00:00.000Z",
+    "cariId": "c1",
+    "tur": "Açılış",
+    "puan": 1354,
+    "sipNo": "",
+    "not": "Açılış bakiyesi (mağaza kayıtlarından)"
+  },
+  {
+    "id": "phmx5ypith1813",
+    "t": "2026-09-01T09:00:00.000Z",
+    "cariId": "c3",
+    "tur": "Açılış",
+    "puan": -293,
+    "sipNo": "",
+    "not": "Açılış bakiyesi (mağaza kayıtlarından)"
+  },
+  {
+    "id": "phmx5ypith5277",
+    "t": "2026-09-01T09:00:00.000Z",
+    "cariId": "c15",
+    "tur": "Açılış",
+    "puan": 820,
+    "sipNo": "",
+    "not": "Açılış bakiyesi (mağaza kayıtlarından)"
+  }
+]

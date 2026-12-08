@@ -1,0 +1,41 @@
+[
+ {
+  "id": "g-std",
+  "ad": "Standart bayi",
+  "isk": 6,
+  "kat": {},
+  "aciklama": "Varsayılan bayi grubu · sitede DEALER_RATE 0,94",
+  "guncel": "2026-11-01T07:00:00.000Z",
+  "katAd": {}
+ },
+ {
+  "id": "g-altin",
+  "ad": "Altın bayi",
+  "isk": 8,
+  "kat": {
+   "k1": 10,
+   "k41": 9
+  },
+  "aciklama": "Yıllık hedefi geçen bayiler",
+  "guncel": "2026-11-19T07:00:00.000Z",
+  "katAd": {
+   "İçecekler": 10,
+   "Temel Gıda": 9
+  }
+ },
+ {
+  "id": "g-bufe",
+  "ad": "Büfe ve kafe",
+  "isk": 6,
+  "kat": {
+   "k29": 9,
+   "k188": 12
+  },
+  "aciklama": "Kahve, çay, kullan-at ağırlıklı işletmeler",
+  "guncel": "2026-11-26T07:00:00.000Z",
+  "katAd": {
+   "Atıştırmalık": 9,
+   "Ev, Yaşam": 12
+  }
+ }
+]

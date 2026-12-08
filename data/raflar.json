@@ -1,0 +1,66 @@
+[
+ {
+  "id": "icecek",
+  "name": "İçecekler",
+  "ico": "bottle-water",
+  "cats": [
+   2
+  ]
+ },
+ {
+  "id": "gida",
+  "name": "Gıda ve temel tüketim",
+  "ico": "wheat-awn",
+  "cats": [
+   4
+  ]
+ },
+ {
+  "id": "atistirmalik",
+  "name": "Atıştırmalık ve şekerleme",
+  "ico": "candy-cane",
+  "cats": [
+   3
+  ]
+ },
+ {
+  "id": "temizlik",
+  "name": "Temizlik ve kağıt",
+  "ico": "spray-can-sparkles",
+  "cats": [
+   6,
+   7
+  ],
+  "notSubs": [
+   "Çöp Poşeti"
+  ]
+ },
+ {
+  "id": "ambalaj",
+  "name": "Ambalaj, bardak ve kullan-at",
+  "ico": "box-open",
+  "subs": [
+   "Kullan At Ürünler",
+   "Poşet",
+   "Çöp Poşeti"
+  ]
+ },
+ {
+  "id": "bakim",
+  "name": "Kişisel bakım",
+  "ico": "pump-soap",
+  "cats": [
+   8
+  ]
+ },
+ {
+  "id": "market",
+  "name": "Tekel dışı market",
+  "ico": "store",
+  "subs": [
+   "Pil",
+   "Hırdavat",
+   "Pet Shop"
+  ]
+ }
+]

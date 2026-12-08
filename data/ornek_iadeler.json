@@ -1,0 +1,55 @@
+[
+  {
+    "id": "IT-1007",
+    "t": "2026-11-28T12:00:00",
+    "sipNo": "AZ261127-5512",
+    "tip": "Değişim",
+    "neden": "Hasarlı ürün geldi",
+    "yontem": "Anlaşmalı kargo ile (kod verilir)",
+    "st": 1,
+    "kod": "AZR771204",
+    "not": "",
+    "gecmis": [
+      {
+        "t": "2026-11-28T15:20:00",
+        "m": "Onaylandı · iade kargo kodu AZR771204"
+      },
+      {
+        "t": "2026-11-28T12:00:00",
+        "m": "Talep alındı (site)"
+      }
+    ],
+    "cariId": "c3"
+  },
+  {
+    "id": "IT-1003",
+    "t": "2026-11-20T12:00:00",
+    "sipNo": "AZ261118-6620",
+    "tip": "İade (para iadesi)",
+    "neden": "Eksik ürün",
+    "yontem": "Anlaşmalı kargo ile (kod verilir)",
+    "st": 3,
+    "kod": "AZR760318",
+    "not": "Cari hesaba alacak olarak işlendi",
+    "tutar": 132.36,
+    "gecmis": [
+      {
+        "t": "2026-11-24T10:00:00",
+        "m": "İade tamamlandı · cari alacak"
+      },
+      {
+        "t": "2026-11-22T14:00:00",
+        "m": "Ürün teslim alındı (kargo)"
+      },
+      {
+        "t": "2026-11-20T16:00:00",
+        "m": "Onaylandı"
+      },
+      {
+        "t": "2026-11-20T12:00:00",
+        "m": "Talep alındı (site)"
+      }
+    ],
+    "cariId": "c1"
+  }
+]

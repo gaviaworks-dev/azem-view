@@ -1,0 +1,177 @@
+{
+ "siparisSinir": {
+  "aktif": true,
+  "kategoriler": {
+   "k1": {
+    "bMax": 60000,
+    "tMin": 24000,
+    "tMax": 600000
+   },
+   "k29": {
+    "bMax": 15000,
+    "tMin": 3000,
+    "tMax": 200000
+   },
+   "k41": {
+    "bMax": 50000,
+    "tMin": 20000,
+    "tMax": 1000000
+   },
+   "k103": {
+    "bMax": 30000,
+    "tMin": 10000,
+    "tMax": 300000
+   },
+   "k132": {
+    "bMax": 25000,
+    "tMin": 8000,
+    "tMax": 250000
+   },
+   "k139": {
+    "bMax": 12000,
+    "tMin": 3000,
+    "tMax": 120000
+   },
+   "k188": {
+    "bMax": 10000,
+    "tMin": 2000,
+    "tMax": 100000
+   }
+  },
+  "mesajEnAz": "Bu üründe en az {n} {birim} sipariş verilebilir",
+  "mesajEnFazla": "Bu üründe en fazla {n} {birim} sipariş verilebilir"
+ },
+ "ucretsizKargo": 10000,
+ "kargoUcret": 149.9,
+ "aracUcret": 249.9,
+ "aracEsik": 5000,
+ "bayiIskonto": 6,
+ "teslimat": {
+  "Standart kargo": true,
+  "Mağazadan teslim al": true,
+  "Azem aracıyla teslim": true
+ },
+ "odeme": {
+  "Kredi / banka kartı": true,
+  "Havale / EFT": true,
+  "Kapıda ödeme": true,
+  "Cari hesap (vadeli)": true
+ },
+ "uyelik": {
+  "bireyselKayit": true,
+  "ticariKayit": "Bayilik talep formu",
+  "kodOnek": "AZM-",
+  "gecici": 48,
+  "ilkGirisDegistir": true,
+  "kilitDeneme": 5,
+  "sifreMin": 8,
+  "sifreHarf": true,
+  "sifreRakam": true,
+  "faturaZorunlu": true,
+  "tcknZorunlu": true,
+  "alanlar": {
+   "ozet": true,
+   "hizliSiparis": true,
+   "siparisler": true,
+   "cari": true,
+   "kosullar": true,
+   "fatura": true,
+   "puan": true,
+   "adresFatura": true,
+   "favoriListe": true,
+   "iade": true
+  }
+ },
+ "magazaAdres": "Kurtuluş Cad. Şişli/İstanbul",
+ "gonderimMin": 1,
+ "gonderimMax": 3,
+ "puan": {
+  "aktif": true,
+  "deger": 1,
+  "minKullan": 0,
+  "maxYuzde": 100,
+  "kazanim": "Teslim edildiğinde",
+  "gecerlilikAy": 12,
+  "tipler": {
+   "Bireysel": true,
+   "Ticari": true
+  },
+  "kuponla": true,
+  "yuvarla": "Aşağı"
+ },
+ "bayiPlatformu": {
+  "kdvGosterim": "Hariç",
+  "osfGoster": true,
+  "kazancGoster": true,
+  "osfTarihGoster": true,
+  "osfNot": "Önerilen satış fiyatı tavsiye niteliğindedir; satış fiyatınızı siz belirlersiniz.",
+  "osfBirim": "adet",
+  "osfYeniGun": 7,
+  "varsayilanGrup": "g-std",
+  "insertWhatsapp": true,
+  "platformAdres": "bayi.azemtoptan.com",
+  "odeme": {
+   "kart": true,
+   "saglayici": "PayTR",
+   "mod": "Test",
+   "taksit": false,
+   "havale": true,
+   "cari": true
+  }
+ },
+ "stokSenkron": {
+  "aktif": false,
+  "kaynak": "Firmanın mevcut ticari programı",
+  "durum": "Yazılım tamamlanınca bağlanacak",
+  "yontem": "Belirlenecek (servis, veritabanı köprüsü ya da zamanlanmış Excel)",
+  "aralik": 15,
+  "son": null,
+  "alanlar": [
+   "Barkod",
+   "Stok kodu",
+   "Stok",
+   "Alış fiyatı",
+   "Satış (liste) fiyatı"
+  ]
+ },
+ "sepetFirsat": {
+  "bireysel": {
+   "aktif": true,
+   "baslik": "Sepetinize fırsat ürünleri",
+   "alt": "Bu hafta indirimde · tek dokunuşla sepete ekleyin",
+   "kaynak": "karma",
+   "urunler": [
+    "karton-bardak-7-oz-50-adet",
+    "jacobs-3u-1-arada-kahve-yumusak-icim-18-gr-40-adet"
+   ],
+   "adet": 8,
+   "kargoEsik": true,
+   "stoksuzGizle": true,
+   "guncel": "2026-11-30T08:00:00.000Z",
+   "guncelleyen": "Ayşe Kaya"
+  },
+  "bayi": {
+   "aktif": true,
+   "baslik": "Sepetinize fırsat ürünleri",
+   "alt": "Size açık insert fırsatları ve size özel fiyatlı ürünler",
+   "kaynak": "karma",
+   "urunler": [],
+   "adet": 8,
+   "stoksuzGizle": true,
+   "guncel": "2026-11-30T08:00:00.000Z",
+   "guncelleyen": "Ayşe Kaya"
+  },
+  "sayac": {
+   "bireysel": {
+    "gosterim": 4812,
+    "ekleme": 356,
+    "ciro": 61840
+   },
+   "bayi": {
+    "gosterim": 1326,
+    "ekleme": 214,
+    "ciro": 187420
+   }
+  }
+ }
+}

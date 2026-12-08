@@ -1,0 +1,1358 @@
+[
+  {
+    "no": "AZ261201-7730",
+    "tarih": "2026-12-01T13:30:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "nazo-visne-aromali-toz-icecek-9-gr-24-adet",
+        "ad": "Nazo Vişne Aromalı Toz İçecek 9 gr 24 Adet",
+        "birim": "Paket",
+        "birimAdet": 24,
+        "adet": 2,
+        "fiyat": 295.75,
+        "kdv": 10
+      },
+      {
+        "urunId": "eti-browni-intense-kahveli-mini-160-gr",
+        "ad": "Eti Browni İntense Kahveli Mini 160 gr",
+        "birim": "Paket",
+        "birimAdet": 10,
+        "adet": 1,
+        "fiyat": 102.38,
+        "kdv": 10
+      }
+    ],
+    "durum": "Aktarım bekliyor",
+    "hazirlik": "Bekliyor",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Fatih",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "",
+      "takip": "",
+      "sevk": ""
+    },
+    "faturaNo": "",
+    "irsaliye": "",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-12-01T13:30:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 5
+  },
+  {
+    "no": "AZ261201-4821",
+    "tarih": "2026-12-01T06:20:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "black-burn-enerji-icecegi-1-lt",
+        "ad": "Black Burn Enerji İçeceği 1 lt",
+        "birim": "Paket",
+        "birimAdet": 12,
+        "adet": 6,
+        "fiyat": 614.25,
+        "kdv": 10
+      },
+      {
+        "urunId": "alpella-harby-karamelli-biskuvi-25-gr-24-adet",
+        "ad": "Alpella Harby Karamelli Bisküvi 25 gr 24 Adet",
+        "birim": "Paket",
+        "birimAdet": 24,
+        "adet": 4,
+        "fiyat": 284.38,
+        "kdv": 10
+      },
+      {
+        "urunId": "indomie-sebzeli-noodle-75-gr-40-adet",
+        "ad": "İndomie Sebzeli Noodle 75 gr 40 Adet",
+        "birim": "Koli",
+        "birimAdet": 40,
+        "adet": 5,
+        "fiyat": 625.63,
+        "kdv": 1
+      }
+    ],
+    "durum": "Aktarım bekliyor",
+    "hazirlik": "Bekliyor",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Şişli",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "",
+      "takip": "",
+      "sevk": ""
+    },
+    "faturaNo": "",
+    "irsaliye": "",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-12-01T06:20:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 108,
+    "hediye": {
+      "promoId": "aralik-cakmak",
+      "urunId": "",
+      "ad": "Çakmak 50'li Kutu",
+      "adet": 1
+    }
+  },
+  {
+    "no": "AZ261130-1170",
+    "tarih": "2026-11-30T11:05:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "icim-sut-1-lt-12-ad",
+        "ad": "İçim Süt 1 lt 12 ad",
+        "birim": "Koli",
+        "birimAdet": 12,
+        "adet": 1,
+        "fiyat": 887.25,
+        "kdv": 10
+      },
+      {
+        "urunId": "nestle-damak-baton-cikolata-30-gr-12-adet",
+        "ad": "Nestle Damak Baton Çikolata 30 gr 12 Adet",
+        "birim": "Paket",
+        "birimAdet": 12,
+        "adet": 2,
+        "fiyat": 284.38,
+        "kdv": 10
+      }
+    ],
+    "durum": "Kargocuya aktarıldı",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Şişli",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "",
+      "sevk": "2026-11-30T16:05:00.000Z",
+      "sorun": "",
+      "not": ""
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-1170",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-30T11:05:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 27
+  },
+  {
+    "no": "AZ261129-9033",
+    "tarih": "2026-11-29T08:40:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "balkupu-toz-seker-1-kg",
+        "ad": "Balküpü Toz Şeker 1 kg",
+        "birim": "Koli",
+        "birimAdet": 20,
+        "adet": 10,
+        "fiyat": 1501.5,
+        "kdv": 1
+      },
+      {
+        "urunId": "metan-lavobo-acici-40-gr-12-adet",
+        "ad": "Metan Lavobo Açıcı 40 gr 12 Adet",
+        "birim": "Paket",
+        "birimAdet": 12,
+        "adet": 6,
+        "fiyat": 273,
+        "kdv": 20
+      }
+    ],
+    "durum": "Dağıtımda",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Kağıthane",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7731902",
+      "sevk": "2026-11-29T13:40:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-29T13:40:00.000Z",
+        "gonderiNo": "G7731902"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-9033",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-29T08:40:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 0,
+    "hediye": {
+      "promoId": "kasim-temizlik",
+      "urunId": "",
+      "ad": "Bulaşık Süngeri 10'lu",
+      "adet": 1
+    }
+  },
+  {
+    "no": "AZ261127-5512",
+    "tarih": "2026-11-27T13:10:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "florex-buzgulu-cop-poseti-buyuk-boy-10-adet",
+        "ad": "Florex Büzgülü Çöp Poşeti Büyük Boy 10 Adet",
+        "birim": "Koli",
+        "birimAdet": 20,
+        "adet": 2,
+        "fiyat": 682.5,
+        "kdv": 20
+      }
+    ],
+    "durum": "Teslim edildi",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Beşiktaş",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7730114",
+      "sevk": "2026-11-27T18:10:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-27T18:10:00.000Z",
+        "gonderiNo": "G7730114"
+      }
+    },
+    "faturaNo": "AZF-55122611",
+    "irsaliye": "IRS-5512",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-27T13:10:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 40
+  },
+  {
+    "no": "AZ261126-3307",
+    "tarih": "2026-11-26T07:00:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "haci-sakir-gul-kalip-sabun-150-gr-4-adet",
+        "ad": "Hacı Şakir Gül Kalıp Sabun 150 gr 4 Adet",
+        "birim": "Paket",
+        "birimAdet": 4,
+        "adet": 8,
+        "fiyat": 170.63,
+        "kdv": 20
+      }
+    ],
+    "durum": "Sorunlu / İade",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Bağcılar",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7729980",
+      "sevk": "2026-11-26T12:00:00.000Z",
+      "sorun": "Hasarlı / ezik koli",
+      "not": "Müşteri arandı, ulaşılamadı.",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-26T12:00:00.000Z",
+        "gonderiNo": "G7729980"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-3307",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-26T07:00:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9
+  },
+  {
+    "no": "AZ261125-2290",
+    "tarih": "2026-11-25T06:30:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "lipton-bardak-ada-cayi-30-gr-20-adet",
+        "ad": "Lipton Bardak Ada Çayı 30 gr 20 Adet",
+        "birim": "Paket",
+        "birimAdet": 20,
+        "adet": 2,
+        "fiyat": 111.48,
+        "kdv": 10
+      },
+      {
+        "urunId": "lipton-bardak-yesil-cay-30-gr-20-adet",
+        "ad": "Lipton Bardak Yeşil Çay 30 gr 20 Adet",
+        "birim": "Paket",
+        "birimAdet": 20,
+        "adet": 1,
+        "fiyat": 111.48,
+        "kdv": 10
+      }
+    ],
+    "durum": "Teslim alındı",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Kadıköy",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7729411",
+      "sevk": "2026-11-25T11:30:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-25T11:30:00.000Z",
+        "gonderiNo": "G7729411"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-2290",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-25T06:30:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 5
+  },
+  {
+    "no": "AZ261124-8812",
+    "tarih": "2026-11-24T12:20:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "nescafe-2-si-1-arada-kahve-10-gr-48-adet",
+        "ad": "Nescafe 2 Si 1 Arada Kahve 10 gr 48 Adet",
+        "birim": "Paket",
+        "birimAdet": 48,
+        "adet": 6,
+        "fiyat": 534.63,
+        "kdv": 10
+      },
+      {
+        "urunId": "eti-browni-visneli-kek-45-gr-24-adet",
+        "ad": "Eti Browni Vişneli Kek 45 gr 24 Adet",
+        "birim": "Koli",
+        "birimAdet": 24,
+        "adet": 4,
+        "fiyat": 386.75,
+        "kdv": 10
+      }
+    ],
+    "durum": "Dağıtımda",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Esenler",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7729102",
+      "sevk": "2026-11-24T17:20:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-24T17:20:00.000Z",
+        "gonderiNo": "G7729102"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-8812",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-24T12:20:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 144,
+    "hediye": {
+      "promoId": "kasim-temizlik",
+      "urunId": "",
+      "ad": "Bulaşık Süngeri 10'lu",
+      "adet": 1
+    }
+  },
+  {
+    "no": "AZ261122-1043",
+    "tarih": "2026-11-22T08:00:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "knorr-domates-corbasi-69-gr-12-adet",
+        "ad": "Knorr Domates Çorbası 69 gr 12 Adet",
+        "birim": "Paket",
+        "birimAdet": 12,
+        "adet": 3,
+        "fiyat": 466.38,
+        "kdv": 1
+      }
+    ],
+    "durum": "Sorunlu / İade",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Üsküdar",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7728770",
+      "sevk": "2026-11-22T13:00:00.000Z",
+      "sorun": "Adreste bulunamadı",
+      "not": "Müşteri arandı, ulaşılamadı.",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-22T13:00:00.000Z",
+        "gonderiNo": "G7728770"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-1043",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-22T08:00:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9
+  },
+  {
+    "no": "AZ261120-5521",
+    "tarih": "2026-11-20T10:40:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "uludag-frutti-extra-orman-meyveli-200-ml-24-adet",
+        "ad": "Uludağ Frutti Extra Orman Meyveli 200 ml 24 Adet",
+        "birim": "Koli",
+        "birimAdet": 24,
+        "adet": 12,
+        "fiyat": 898.63,
+        "kdv": 10
+      },
+      {
+        "urunId": "bounty-cikolata-57-gr-24-adet",
+        "ad": "Bounty Çikolata 57 gr 24 Adet",
+        "birim": "Paket",
+        "birimAdet": 24,
+        "adet": 6,
+        "fiyat": 1478.75,
+        "kdv": 10
+      }
+    ],
+    "durum": "Teslim edildi",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Şişli",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7728400",
+      "sevk": "2026-11-20T15:40:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-20T15:40:00.000Z",
+        "gonderiNo": "G7728400"
+      }
+    },
+    "faturaNo": "AZF-55212611",
+    "irsaliye": "IRS-5521",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-20T10:40:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 0,
+    "puanKazan": 264,
+    "hediye": {
+      "promoId": "kasim-temizlik",
+      "urunId": "",
+      "ad": "Bulaşık Süngeri 10'lu",
+      "adet": 1
+    }
+  },
+  {
+    "no": "AZ261118-6620",
+    "tarih": "2026-11-18T07:15:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "eti-browni-intense-cikolatali-mini-160-gr",
+        "ad": "Eti Browni İntense Çikolatalı Mini 160 gr",
+        "birim": "Paket",
+        "birimAdet": 10,
+        "adet": 5,
+        "fiyat": 102.38,
+        "kdv": 10
+      }
+    ],
+    "durum": "Teslim edildi",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Beyoğlu",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7728011",
+      "sevk": "2026-11-18T12:15:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-18T12:15:00.000Z",
+        "gonderiNo": "G7728011"
+      }
+    },
+    "faturaNo": "AZF-66202611",
+    "irsaliye": "IRS-6620",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-18T07:15:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9
+  },
+  {
+    "no": "AZ261115-3390",
+    "tarih": "2026-11-15T14:05:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "florex-buzgulu-cop-poseti-buyuk-boy-10-adet",
+        "ad": "Florex Büzgülü Çöp Poşeti Büyük Boy 10 Adet",
+        "birim": "Koli",
+        "birimAdet": 20,
+        "adet": 1,
+        "fiyat": 682.5,
+        "kdv": 20
+      },
+      {
+        "urunId": "icim-sut-1-lt-12-ad",
+        "ad": "İçim Süt 1 lt 12 ad",
+        "birim": "Koli",
+        "birimAdet": 12,
+        "adet": 2,
+        "fiyat": 887.25,
+        "kdv": 10
+      }
+    ],
+    "durum": "Sorunlu / İade",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Ataşehir",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7727650",
+      "sevk": "2026-11-15T19:05:00.000Z",
+      "sorun": "Eksik ürün",
+      "not": "Müşteri arandı, ulaşılamadı.",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-15T19:05:00.000Z",
+        "gonderiNo": "G7727650"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-3390",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-15T14:05:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 74
+  },
+  {
+    "no": "AZ261112-7104",
+    "tarih": "2026-11-12T06:00:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "nescafe-3-u-1-arada-sutlu-kopuklu-kahve-17-4-gr-56-adet",
+        "ad": "Nescafe 3 Ü 1 Arada Sütlü Köpüklü Kahve 17,4 gr 56 Adet",
+        "birim": "Paket",
+        "birimAdet": 56,
+        "adet": 2,
+        "fiyat": 602.88,
+        "kdv": 10
+      },
+      {
+        "urunId": "eti-benimo-lokmalik-80-gr-18-adet",
+        "ad": "Eti Benimo Lokmalık 80 gr 18 Adet",
+        "birim": "Koli",
+        "birimAdet": 18,
+        "adet": 1,
+        "fiyat": 625.63,
+        "kdv": 10
+      }
+    ],
+    "durum": "Teslim edildi",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Şişli",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7727201",
+      "sevk": "2026-11-12T11:00:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-12T11:00:00.000Z",
+        "gonderiNo": "G7727201"
+      }
+    },
+    "faturaNo": "AZF-71042611",
+    "irsaliye": "IRS-7104",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-12T06:00:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 55
+  },
+  {
+    "no": "AZ261109-4478",
+    "tarih": "2026-11-09T11:30:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "eti-burcak-sutlu-kakao-kremali-biskuvi-100-gr-12-adet",
+        "ad": "Eti Burçak Sütlü Kakao Kremalı Bisküvi 100 gr 12 Adet",
+        "birim": "Koli",
+        "birimAdet": 12,
+        "adet": 8,
+        "fiyat": 671.13,
+        "kdv": 10
+      },
+      {
+        "urunId": "knorr-kremali-mantar-corbasi-63-gr-12-adet",
+        "ad": "Knorr Kremalı Mantar Çorbası 63 gr 12 Adet",
+        "birim": "Paket",
+        "birimAdet": 12,
+        "adet": 3,
+        "fiyat": 466.38,
+        "kdv": 1
+      }
+    ],
+    "durum": "Teslim edildi",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Güngören",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7726890",
+      "sevk": "2026-11-09T16:30:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-09T16:30:00.000Z",
+        "gonderiNo": "G7726890"
+      }
+    },
+    "faturaNo": "AZF-44782611",
+    "irsaliye": "IRS-4478",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-09T11:30:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 202
+  },
+  {
+    "no": "AZ261105-9921",
+    "tarih": "2026-11-05T09:00:00.000Z",
+    "cariId": "c3",
+    "kalemler": [
+      {
+        "urunId": "lipton-bardak-kusburnu-50-gr-20-adet",
+        "ad": "Lipton Bardak Kuşburnu 50 gr 20 Adet",
+        "birim": "Paket",
+        "birimAdet": 20,
+        "adet": 3,
+        "fiyat": 111.48,
+        "kdv": 10
+      }
+    ],
+    "durum": "Teslim edildi",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a21",
+      "baslik": "Ev",
+      "ad": "Elif",
+      "soyad": "Demir",
+      "telefon": "05324567890",
+      "il": "İstanbul",
+      "ilce": "Şişli",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Bireysel",
+      "firma": "",
+      "vergiDairesi": "",
+      "vergiNo": "",
+      "adres": {
+        "id": "a21",
+        "baslik": "Ev",
+        "ad": "Elif",
+        "soyad": "Demir",
+        "telefon": "05324567890",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Halaskargazi Cad. No: 112 D: 5",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Kredi / banka kartı",
+    "odemeDurum": "Ödendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7726402",
+      "sevk": "2026-11-05T14:00:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-05T14:00:00.000Z",
+        "gonderiNo": "G7726402"
+      }
+    },
+    "faturaNo": "AZF-99212611",
+    "irsaliye": "IRS-9921",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-05T09:00:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9
+  },
+  {
+    "no": "AZ261102-2266",
+    "tarih": "2026-11-02T07:45:00.000Z",
+    "cariId": "c1",
+    "kalemler": [
+      {
+        "urunId": "florex-cop-poseti-pro-jumbo-80-x-110-500-gr-10-adet",
+        "ad": "Florex Çöp Poşeti Pro Jumbo 80 x 110 500 gr 10 Adet",
+        "birim": "Koli",
+        "birimAdet": 20,
+        "adet": 4,
+        "fiyat": 1478.75,
+        "kdv": 20
+      },
+      {
+        "urunId": "elde-yuzey-temizleyici-mendil",
+        "ad": "Elde Yüzey Temizleyici Mendil",
+        "birim": "Adet",
+        "birimAdet": 1,
+        "adet": 2,
+        "fiyat": 134.55,
+        "kdv": 20
+      }
+    ],
+    "durum": "Kargocuya aktarıldı",
+    "hazirlik": "Hazır",
+    "teslimat": "Standart kargo",
+    "adres": {
+      "id": "a01",
+      "baslik": "Merkez",
+      "ad": "Hakan",
+      "soyad": "Yıldız",
+      "telefon": "05321112233",
+      "il": "İstanbul",
+      "ilce": "Ümraniye",
+      "mahalle": "",
+      "adres": "Örnek Mah. Teslimat Sk. No: 3",
+      "varsayilan": true
+    },
+    "faturaAyni": false,
+    "fatura": {
+      "tip": "Ticari",
+      "firma": "Yıldız Gıda Ltd. Şti.",
+      "vergiDairesi": "Şişli",
+      "vergiNo": "4871203565",
+      "adres": {
+        "id": "a01",
+        "baslik": "Merkez",
+        "ad": "Hakan",
+        "soyad": "Yıldız",
+        "telefon": "05321112233",
+        "il": "İstanbul",
+        "ilce": "Şişli",
+        "mahalle": "",
+        "adres": "Ergenekon Cad. No: 41",
+        "varsayilan": true
+      }
+    },
+    "odeme": "Cari hesap (vadeli)",
+    "odemeDurum": "Cari hesaba işlendi",
+    "kupon": null,
+    "kargo": {
+      "firma": "Anlaşmalı kargo",
+      "takip": "AZK7726011",
+      "sevk": "2026-11-02T12:45:00.000Z",
+      "sorun": "",
+      "not": "",
+      "aktarim": {
+        "durum": "Aktarıldı",
+        "t": "2026-11-02T12:45:00.000Z",
+        "gonderiNo": "G7726011"
+      }
+    },
+    "faturaNo": "",
+    "irsaliye": "IRS-2266",
+    "not": "",
+    "kaynak": "Web (site demo)",
+    "siteDemo": true,
+    "gecmis": [
+      {
+        "t": "2026-11-02T07:45:00.000Z",
+        "m": "Sipariş alındı (web)"
+      }
+    ],
+    "kargoBedeli": 149.9,
+    "puanKazan": 10
+  }
+]

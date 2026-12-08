@@ -1,0 +1,111 @@
+[
+ {
+  "t": "2026-12-05T10:15:00",
+  "urunId": "knorr-kremali-tavuk-corbasi-65-gr-12-adet",
+  "tur": "ÖSF",
+  "eski": 49.88,
+  "yeni": 52.5,
+  "kim": "Mehmet Azem",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-05T10:10:00",
+  "urunId": "jacobs-3u-1-arada-kahve-yumusak-icim-18-gr-40-adet",
+  "tur": "ÖSF",
+  "eski": 15.68,
+  "yeni": 16.5,
+  "kim": "Ayşe Kaya",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-04T10:16:00",
+  "urunId": "acord-temizlik-bezi-3-adet",
+  "tur": "ÖSF",
+  "eski": 14.73,
+  "yeni": 15.5,
+  "kim": "Ayşe Kaya",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-04T10:11:00",
+  "urunId": "nescafe-3-u-1-arada-kahve-17-5-gr-56-adet",
+  "tur": "ÖSF",
+  "eski": 13.06,
+  "yeni": 13.75,
+  "kim": "Mehmet Azem",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-03T10:17:00",
+  "urunId": "arko-yagli-krem-20-cc-12-adet",
+  "tur": "ÖSF",
+  "eski": 44.41,
+  "yeni": 46.75,
+  "kim": "Mehmet Azem",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-03T10:12:00",
+  "urunId": "nestle-damak-kare-cikolata-60-gr-6-adet",
+  "tur": "ÖSF",
+  "eski": 103.07,
+  "yeni": 108.5,
+  "kim": "Ayşe Kaya",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-02T10:18:00",
+  "urunId": "dalin-bebe-sampuani-500-ml",
+  "tur": "ÖSF",
+  "eski": 171.95,
+  "yeni": 181,
+  "kim": "Ayşe Kaya",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-02T10:13:00",
+  "urunId": "eti-burcak-sutlu-cikolatali-biskuvi-114-gr-12-adet",
+  "tur": "ÖSF",
+  "eski": 50.35,
+  "yeni": 53,
+  "kim": "Mehmet Azem",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-01T10:19:00",
+  "urunId": "beybi-latex-eldiven-m-beden-100-adet",
+  "tur": "ÖSF",
+  "eski": 2.8,
+  "yeni": 2.95,
+  "kim": "Mehmet Azem",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-12-01T10:14:00",
+  "urunId": "indomie-sebzeli-noodle-75-gr-40-adet",
+  "tur": "ÖSF",
+  "eski": 18.52,
+  "yeni": 19.5,
+  "kim": "Ayşe Kaya",
+  "not": "Haftalık fiyat kontrolü"
+ },
+ {
+  "t": "2026-11-30T07:00:00",
+  "urunId": "karton-bardak-7-oz-50-adet",
+  "tur": "Özel fiyat",
+  "cariId": "c1",
+  "eski": 1990,
+  "yeni": 1950,
+  "kim": "Mehmet Azem",
+  "not": "Yıllık anlaşma"
+ },
+ {
+  "t": "2026-11-28T06:30:00",
+  "urunId": "balkupu-toz-seker-1-kg",
+  "tur": "Liste",
+  "eski": 1450,
+  "yeni": 1501.5,
+  "kim": "Ayşe Kaya",
+  "not": "Tedarikçi zammı"
+ }
+]

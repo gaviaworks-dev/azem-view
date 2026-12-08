@@ -1,0 +1,12 @@
+{
+  "name": "Azem Bayi Platformu",
+  "short_name": "Azem Bayi",
+  "description": "Azem Toptan ticari müşteri platformu",
+  "start_url": "bayi.html#ana",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f3f7",
+  "theme_color": "#1a114d",
+  "lang": "tr",
+  "icons": [{ "src": "img/azem-logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

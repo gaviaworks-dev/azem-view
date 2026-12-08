@@ -1,0 +1,362 @@
+[
+ {
+  "id": "c1",
+  "tip": "Ticari",
+  "segment": "Bayi",
+  "ad": "Hakan",
+  "soyad": "Yıldız",
+  "firma": "Yıldız Gıda Ltd. Şti.",
+  "faaliyet": "Market",
+  "ilce": "Şişli",
+  "il": "İstanbul",
+  "vergiDairesi": "Şişli",
+  "vergiNo": "4871203565",
+  "telefon": "05321112233",
+  "email": "hakan@yildizgida.com.tr",
+  "adresler": [
+   {
+    "id": "a01",
+    "baslik": "Merkez",
+    "ad": "Hakan",
+    "soyad": "Yıldız",
+    "telefon": "05321112233",
+    "il": "İstanbul",
+    "ilce": "Şişli",
+    "mahalle": "",
+    "adres": "Ergenekon Cad. No: 41",
+    "varsayilan": true
+   }
+  ],
+  "favoriler": [
+   "lipton-bardak-yesil-cay-30-gr-20-adet",
+   "nestle-damak-inci-kare-cikolata-60-gr-6-adet",
+   "boringer-sekerli-vanilin-5-gr-36-adet",
+   "metan-lavobo-acici-40-gr-12-adet",
+   "only-tuvalet-kagidi-16-adet"
+  ],
+  "tercihler": {
+   "kampanya": false,
+   "siparis": true,
+   "eposta": true,
+   "sms": true,
+   "telefon": false
+  },
+  "onaylar": {
+   "uyelikKvkk": "2026-10-03T07:00:00.000Z",
+   "acikRiza": null
+  },
+  "bakiye": -18450.75,
+  "limit": 150000,
+  "vade": 30,
+  "durum": "Aktif",
+  "demo": false,
+  "kayit": "2026-09-15T07:00:00.000Z",
+  "sonGiris": "2026-11-18T07:00:00.000Z",
+  "not": "",
+  "kod": "AZM-1042",
+  "puan": 0,
+  "hareket": [
+   {
+    "t": "2026-11-04",
+    "a": "Fatura AZF-24811",
+    "b": 12840.4,
+    "c": 0
+   },
+   {
+    "t": "2026-11-12",
+    "a": "Havale ödemesi",
+    "b": 0,
+    "c": 10000
+   },
+   {
+    "t": "2026-11-21",
+    "a": "Fatura AZF-25102",
+    "b": 15610.35,
+    "c": 0
+   }
+  ],
+  "fatura": {
+   "unvan": "Yıldız Gıda Ltd. Şti.",
+   "vd": "Şişli",
+   "vkn": "4871203565",
+   "yetkili": "Hakan Yıldız",
+   "adresId": "a01",
+   "eFatura": true
+  },
+  "giris": {
+   "kullanici": "yildizgida",
+   "durum": "Aktif",
+   "sifreT": "2026-06-06T08:00:00.000Z",
+   "olusturan": "Mehmet Azem"
+  },
+  "alt": [],
+  "acikHesap": true,
+  "iskonto": 6,
+  "fiyatListesi": "Bayi fiyatı · %6 iskonto",
+  "grup": "g-altin",
+  "ozelFiyat": {
+   "karton-bardak-7-oz-50-adet": 1950,
+   "balkupu-toz-seker-1-kg": 1410
+  },
+  "engelli": false,
+  "oturumlar": [
+   {
+    "id": "o1",
+    "cihaz": "Chrome · Windows",
+    "konum": "İstanbul",
+    "t": "2026-12-01T06:12:00.000Z"
+   },
+   {
+    "id": "o2",
+    "cihaz": "Safari · iPhone",
+    "konum": "İstanbul",
+    "t": "2026-11-30T18:40:00.000Z"
+   }
+  ],
+  "islemKaydi": [
+   {
+    "t": "2026-12-01T06:12:00.000Z",
+    "a": "Giriş yapıldı · Chrome · Windows"
+   },
+   {
+    "t": "2026-11-30T18:40:00.000Z",
+    "a": "Insert açıldı · Bugünün fırsatları"
+   },
+   {
+    "t": "2026-11-26T08:00:00.000Z",
+    "a": "Sipariş verildi"
+   },
+   {
+    "t": "2026-11-22T07:30:00.000Z",
+    "a": "Fatura bilgileri güncellendi"
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "tip": "Bireysel",
+  "segment": "Standart",
+  "ad": "Elif",
+  "soyad": "Demir",
+  "firma": "",
+  "faaliyet": "",
+  "ilce": "Şişli",
+  "il": "İstanbul",
+  "vergiDairesi": "",
+  "vergiNo": "",
+  "telefon": "05324567890",
+  "email": "demo@azem.com",
+  "adresler": [
+   {
+    "id": "a21",
+    "baslik": "Ev",
+    "ad": "Elif",
+    "soyad": "Demir",
+    "telefon": "05324567890",
+    "il": "İstanbul",
+    "ilce": "Şişli",
+    "mahalle": "",
+    "adres": "Halaskargazi Cad. No: 112 D: 5",
+    "varsayilan": true
+   },
+   {
+    "id": "a22",
+    "baslik": "İş",
+    "ad": "Elif",
+    "soyad": "Demir",
+    "telefon": "05324567890",
+    "il": "İstanbul",
+    "ilce": "Beşiktaş",
+    "mahalle": "",
+    "adres": "Barbaros Bulv. No: 74 Kat: 3",
+    "varsayilan": false
+   }
+  ],
+  "favoriler": [
+   "lipton-bardak-ihlamur-32-gr-20-adet",
+   "nazo-visne-aromali-toz-icecek-9-gr-24-adet",
+   "eti-browni-intense-cikolatali-mini-160-gr",
+   "boringer-hamur-kabartma-tozu-10-gr-36-adet",
+   "boringer-sekerli-vanilin-5-gr-36-adet",
+   "knorr-kremali-tavuk-corbasi-65-gr-12-adet"
+  ],
+  "tercihler": {
+   "kampanya": true,
+   "siparis": true,
+   "eposta": true,
+   "sms": true,
+   "telefon": false
+  },
+  "onaylar": {
+   "uyelikKvkk": "2026-07-13T07:00:00.000Z",
+   "acikRiza": "2025-12-26T07:00:00.000Z"
+  },
+  "bakiye": 0,
+  "limit": 0,
+  "vade": 0,
+  "durum": "Aktif",
+  "demo": false,
+  "kayit": "2026-09-23T07:00:00.000Z",
+  "sonGiris": "2026-11-17T13:00:00.000Z",
+  "not": "",
+  "kod": "",
+  "puan": 0,
+  "fatProfiller": [
+   {
+    "id": "f-main",
+    "tip": "Bireysel",
+    "varsayilan": true,
+    "ad": "Elif Demir",
+    "tckn": "10000000146",
+    "adres": "Halaskargazi Cad. No: 112 D: 5",
+    "il": "İstanbul",
+    "ilce": "Şişli",
+    "tel": "05324567890"
+   },
+   {
+    "id": "f-2",
+    "tip": "Ticari",
+    "varsayilan": false,
+    "unvan": "Demir Kafe Ltd. Şti.",
+    "vd": "Beşiktaş",
+    "vkn": "4871203565",
+    "yetkili": "Elif Demir",
+    "adres": "Barbaros Bulv. No: 74",
+    "il": "İstanbul",
+    "ilce": "Beşiktaş",
+    "tel": "05324567890"
+   }
+  ],
+  "listeler": [
+   {
+    "id": "l1",
+    "ad": "Aylık market",
+    "kalem": 3
+   },
+   {
+    "id": "l2",
+    "ad": "Ofis mutfağı",
+    "kalem": 2
+   }
+  ],
+  "hareket": [],
+  "fatura": {
+   "adSoyad": "Elif Demir",
+   "tckn": "10000000146",
+   "adresId": "a21"
+  },
+  "giris": {
+   "kullanici": "demo@azem.com",
+   "durum": "Aktif",
+   "sifreT": "2026-09-23T07:00:00.000Z",
+   "olusturan": "Kendisi (Üye ol)"
+  },
+  "alt": []
+ },
+ {
+  "id": "c15",
+  "tip": "Ticari",
+  "segment": "Bayi",
+  "ad": "",
+  "soyad": "",
+  "firma": "Kuzey Market",
+  "faaliyet": "Market",
+  "ilce": "Beyoğlu",
+  "il": "İstanbul",
+  "vergiDairesi": "Beyoğlu",
+  "vergiNo": "",
+  "telefon": "05332224455",
+  "email": "kuzeymarket@gmail.com",
+  "adresler": [
+   {
+    "id": "a141",
+    "baslik": "Mağaza",
+    "ad": "",
+    "soyad": "",
+    "telefon": "05332224455",
+    "il": "İstanbul",
+    "ilce": "Beyoğlu",
+    "mahalle": "",
+    "adres": "Tarlabaşı Bulv. No: 7",
+    "varsayilan": true
+   }
+  ],
+  "favoriler": [
+   "eti-burcak-sutlu-kakao-kremali-biskuvi-100-gr-12-adet",
+   "boringer-hamur-kabartma-tozu-10-gr-36-adet",
+   "knorr-ezogelin-corbasi-74-gr-12-adet",
+   "florex-buzgulu-cop-poseti-orta-boy-10-adet",
+   "freshmaker-cep-islak-mendil-36-adet",
+   "only-tuvalet-kagidi-16-adet"
+  ],
+  "tercihler": {
+   "kampanya": true,
+   "siparis": true,
+   "eposta": true,
+   "sms": true,
+   "telefon": false
+  },
+  "onaylar": {
+   "uyelikKvkk": "2026-02-10T07:00:00.000Z",
+   "acikRiza": "2026-08-07T07:00:00.000Z"
+  },
+  "bakiye": -4200,
+  "limit": 60000,
+  "vade": 15,
+  "durum": "Aktif",
+  "demo": false,
+  "kayit": "2026-01-26T07:00:00.000Z",
+  "sonGiris": "2026-12-01T11:00:00.000Z",
+  "not": "",
+  "kod": "AZM-2210",
+  "puan": 0,
+  "hareket": [],
+  "fatura": {
+   "unvan": "Kuzey Market",
+   "vd": "Beyoğlu",
+   "vkn": "",
+   "yetkili": "",
+   "adresId": "a141",
+   "eFatura": false
+  },
+  "giris": {
+   "kullanici": "kuzeymarket",
+   "durum": "Aktif",
+   "sifreT": "2026-06-14T08:00:00.000Z",
+   "olusturan": "Mehmet Azem"
+  },
+  "alt": [],
+  "acikHesap": true,
+  "iskonto": 6,
+  "fiyatListesi": "Bayi fiyatı · %6 iskonto",
+  "grup": "g-bufe",
+  "ozelFiyat": {},
+  "engelli": false,
+  "oturumlar": [
+   {
+    "id": "o1",
+    "cihaz": "Chrome · Windows",
+    "konum": "İstanbul",
+    "t": "2026-12-01T06:12:00.000Z"
+   }
+  ],
+  "islemKaydi": [
+   {
+    "t": "2026-12-01T06:12:00.000Z",
+    "a": "Giriş yapıldı · Chrome · Windows"
+   },
+   {
+    "t": "2026-11-30T18:40:00.000Z",
+    "a": "Insert açıldı · Bugünün fırsatları"
+   },
+   {
+    "t": "2026-11-26T08:00:00.000Z",
+    "a": "Sipariş verildi"
+   },
+   {
+    "t": "2026-11-22T07:30:00.000Z",
+    "a": "Fatura bilgileri güncellendi"
+   }
+  ]
+ }
+]

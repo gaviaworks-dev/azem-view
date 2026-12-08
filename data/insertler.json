@@ -1,0 +1,656 @@
+[
+ {
+  "id": "ins-gunluk-1207",
+  "tur": "gunluk",
+  "bolum": "Bugünün fırsatları",
+  "baslik": "Bugünün fırsatları",
+  "alt": "Sadece bugün, stoklarla sınırlı",
+  "renk": "#d6304a",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "balkupu-toz-seker-1-kg",
+    "fiyat": 1291.29,
+    "limit": 0
+   },
+   {
+    "urunId": "balkupu-kup-seker-1-kg",
+    "fiyat": 1441.44,
+    "limit": 0
+   },
+   {
+    "urunId": "karton-bardak-7-oz-50-adet",
+    "fiyat": 1965.6,
+    "limit": 0
+   },
+   {
+    "urunId": "domestos-camasir-suyu-ultra-beyaz-3240-ml",
+    "fiyat": 231.87,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-07T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 828,
+  "tiklama": 104,
+  "siparis": 8,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-yeni-1207",
+  "tur": "gunluk",
+  "bolum": "Yeni gelen ürünler",
+  "baslik": "Rafa yeni girenler",
+  "alt": "Bu hafta depoya giren ürünler",
+  "renk": "#3662a2",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "icim-sut-1-lt-12-ad",
+    "fiyat": 816.27,
+    "limit": 0
+   },
+   {
+    "urunId": "nazo-visne-aromali-toz-icecek-9-gr-24-adet",
+    "fiyat": 272.09,
+    "limit": 0
+   },
+   {
+    "urunId": "nestle-damak-baklava-kare-cikolata-60-gr-6-adet",
+    "fiyat": 491.86,
+    "limit": 0
+   },
+   {
+    "urunId": "eti-benimo-lokmalik-80-gr-18-adet",
+    "fiyat": 575.58,
+    "limit": 0
+   },
+   {
+    "urunId": "balkupu-toz-seker-1-kg",
+    "fiyat": 1381.38,
+    "limit": 0
+   },
+   {
+    "urunId": "knorr-brokoli-corbasi-70-gr-12-adet",
+    "fiyat": 429.07,
+    "limit": 0
+   },
+   {
+    "urunId": "florex-cop-poseti-jumbo-orta-boy-80-x-110-400-gr-10-adet",
+    "fiyat": 1046.5,
+    "limit": 0
+   },
+   {
+    "urunId": "florex-cop-poseti-mini-boy-44-x-45-40-adet",
+    "fiyat": 1046.5,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-07T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 733,
+  "tiklama": 42,
+  "siparis": 5,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-avantaj-1207",
+  "tur": "gunluk",
+  "bolum": "Günlük fiyat avantajları",
+  "baslik": "Büfe ve kafe avantajı",
+  "alt": "Kahve, çay ve kullan-at ürünlerde",
+  "renk": "#7a4bd1",
+  "gruplar": [
+   "g-bufe",
+   "g-altin"
+  ],
+  "urunler": [
+   {
+    "urunId": "jacobs-3u-1-arada-kahve-yumusak-icim-18-gr-40-adet",
+    "fiyat": 430.43,
+    "limit": 0
+   },
+   {
+    "urunId": "karton-bardak-12-oz-40-adet",
+    "fiyat": 60.06,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-07T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 330,
+  "tiklama": 86,
+  "siparis": 12,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-stok-1207",
+  "tur": "gunluk",
+  "bolum": "Stokla sınırlı kampanyalar",
+  "baslik": "Stokla sınırlı",
+  "alt": "Her üründe sınırlı koli",
+  "renk": "#a35f00",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "black-burn-enerji-icecegi-1-lt",
+    "fiyat": 515.97,
+    "limit": 40
+   },
+   {
+    "urunId": "florex-cop-poseti-jumbo-orta-boy-80-x-110-400-gr-10-adet",
+    "fiyat": 966.88,
+    "limit": 30
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-07T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 881,
+  "tiklama": 122,
+  "siparis": 12,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-hafta-urun",
+  "tur": "haftalik",
+  "bolum": "Haftanın ürünleri",
+  "baslik": "Haftanın ürünleri",
+  "alt": "Pazartesi–pazar geçerli",
+  "renk": "#1a114d",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "balkupu-toz-seker-1-kg",
+    "fiyat": 1366.37,
+    "limit": 0
+   },
+   {
+    "urunId": "karton-bardak-7-oz-50-adet",
+    "fiyat": 2009.28,
+    "limit": 0
+   },
+   {
+    "urunId": "black-burn-enerji-icecegi-1-lt",
+    "fiyat": 558.97,
+    "limit": 0
+   },
+   {
+    "urunId": "florex-cop-poseti-pro-jumbo-80-x-110-500-gr-10-adet",
+    "fiyat": 1330.88,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-ihlamur-32-gr-20-adet",
+    "fiyat": 102.56,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 787,
+  "tiklama": 23,
+  "siparis": 7,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-hafta-gida",
+  "tur": "haftalik",
+  "bolum": "Gıda ve temel tüketim",
+  "baslik": "Gıda ve temel tüketim",
+  "alt": "Şeker, makarna, pratik yemek",
+  "renk": "#1d7a4f",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "balkupu-kup-seker-1-kg",
+    "fiyat": 1474.2,
+    "limit": 0
+   },
+   {
+    "urunId": "balkupu-toz-seker-1-kg",
+    "fiyat": 1351.35,
+    "limit": 0
+   },
+   {
+    "urunId": "boringer-hamur-kabartma-tozu-10-gr-36-adet",
+    "fiyat": 92.14,
+    "limit": 0
+   },
+   {
+    "urunId": "boringer-sekerli-vanilin-5-gr-36-adet",
+    "fiyat": 92.14,
+    "limit": 0
+   },
+   {
+    "urunId": "dr-oetker-hamur-kabartma-tozu-5-adet-50-gr",
+    "fiyat": 30.72,
+    "limit": 0
+   },
+   {
+    "urunId": "indomie-korili-noodle-75-gr-40-adet",
+    "fiyat": 563.07,
+    "limit": 0
+   },
+   {
+    "urunId": "indomie-sebzeli-noodle-75-gr-40-adet",
+    "fiyat": 563.07,
+    "limit": 0
+   },
+   {
+    "urunId": "indomie-tavuklu-noodle-70-gr-40-adet",
+    "fiyat": 563.07,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 302,
+  "tiklama": 39,
+  "siparis": 24,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-hafta-temizlik",
+  "tur": "haftalik",
+  "bolum": "Temizlik ürünleri",
+  "baslik": "Temizlik haftası",
+  "alt": "Deterjan, çamaşır, genel temizlik",
+  "renk": "#0e7490",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "metan-lavobo-acici-40-gr-12-adet",
+    "fiyat": 245.7,
+    "limit": 0
+   },
+   {
+    "urunId": "domestos-wc-blok-5li-guc-cam-ferahligi-50-g",
+    "fiyat": 80.73,
+    "limit": 0
+   },
+   {
+    "urunId": "domestos-wc-blok-5li-guc-manolya-ferahligi-50-g",
+    "fiyat": 80.73,
+    "limit": 0
+   },
+   {
+    "urunId": "domestos-wc-blok-5li-guc-okyanus-ferahligi-50-g",
+    "fiyat": 80.73,
+    "limit": 0
+   },
+   {
+    "urunId": "domestos-camasir-suyu-ultra-beyaz-3240-ml",
+    "fiyat": 237.14,
+    "limit": 0
+   },
+   {
+    "urunId": "omo-matik-toz-camasir-deterjani-6-kg",
+    "fiyat": 534.83,
+    "limit": 0
+   },
+   {
+    "urunId": "acord-temizlik-bezi-3-adet",
+    "fiyat": 30.72,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 282,
+  "tiklama": 38,
+  "siparis": 14,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-hafta-icecek",
+  "tur": "haftalik",
+  "bolum": "İçecekler",
+  "baslik": "İçecek rafı",
+  "alt": "Çay, kahve, gazlı ve gazsız",
+  "renk": "#2563eb",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "black-burn-enerji-icecegi-1-lt",
+    "fiyat": 558.97,
+    "limit": 0
+   },
+   {
+    "urunId": "uludag-frutti-extra-limon-aromali-200-ml-24-adet",
+    "fiyat": 817.75,
+    "limit": 0
+   },
+   {
+    "urunId": "uludag-frutti-extra-orman-meyveli-200-ml-24-adet",
+    "fiyat": 817.75,
+    "limit": 0
+   },
+   {
+    "urunId": "icim-sut-1-lt-12-ad",
+    "fiyat": 807.4,
+    "limit": 0
+   },
+   {
+    "urunId": "jacobs-3u-1-arada-kahve-yumusak-icim-18-gr-40-adet",
+    "fiyat": 445.11,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-ada-cayi-30-gr-20-adet",
+    "fiyat": 101.45,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-ihlamur-32-gr-20-adet",
+    "fiyat": 101.45,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-kusburnu-50-gr-20-adet",
+    "fiyat": 101.45,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 217,
+  "tiklama": 59,
+  "siparis": 6,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-hafta-ambalaj",
+  "tur": "haftalik",
+  "bolum": "Karton bardak ve ambalaj",
+  "baslik": "Bardak ve ambalaj",
+  "alt": "Karton bardak, poşet, kullan-at",
+  "renk": "#9a3412",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "lipton-bardak-ada-cayi-30-gr-20-adet",
+    "fiyat": 100.33,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-ihlamur-32-gr-20-adet",
+    "fiyat": 100.33,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-kusburnu-50-gr-20-adet",
+    "fiyat": 100.33,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-papatya-30-gr-20-adet",
+    "fiyat": 100.33,
+    "limit": 0
+   },
+   {
+    "urunId": "lipton-bardak-yesil-cay-30-gr-20-adet",
+    "fiyat": 100.33,
+    "limit": 0
+   },
+   {
+    "urunId": "florex-cop-poseti-jumbo-orta-boy-80-x-110-400-gr-10-adet",
+    "fiyat": 1023.75,
+    "limit": 0
+   },
+   {
+    "urunId": "florex-cop-poseti-pro-jumbo-80-x-110-500-gr-10-adet",
+    "fiyat": 1330.88,
+    "limit": 0
+   },
+   {
+    "urunId": "florex-cop-poseti-mini-boy-44-x-45-40-adet",
+    "fiyat": 1023.75,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 140,
+  "tiklama": 51,
+  "siparis": 13,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-hafta-seker",
+  "tur": "haftalik",
+  "bolum": "Sakız, şekerleme ve çakmak",
+  "baslik": "Kasa önü ürünleri",
+  "alt": "Şekerleme, çikolata, bar",
+  "renk": "#be185d",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "bounty-cikolata-57-gr-24-adet",
+    "fiyat": 1345.66,
+    "limit": 0
+   },
+   {
+    "urunId": "nestle-damak-baklava-kare-cikolata-60-gr-6-adet",
+    "fiyat": 486.51,
+    "limit": 0
+   },
+   {
+    "urunId": "nestle-damak-baton-cikolata-30-gr-12-adet",
+    "fiyat": 258.79,
+    "limit": 0
+   },
+   {
+    "urunId": "nestle-damak-inci-kare-cikolata-60-gr-6-adet",
+    "fiyat": 486.51,
+    "limit": 0
+   },
+   {
+    "urunId": "nestle-damak-kare-cikolata-60-gr-6-adet",
+    "fiyat": 476.16,
+    "limit": 0
+   },
+   {
+    "urunId": "eti-browni-intense-cikolatali-mini-160-gr",
+    "fiyat": 93.17,
+    "limit": 0
+   },
+   {
+    "urunId": "eti-burcak-sutlu-cikolatali-biskuvi-114-gr-12-adet",
+    "fiyat": 465.81,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 289,
+  "tiklama": 138,
+  "siparis": 5,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-gecen-hafta",
+  "tur": "haftalik",
+  "bolum": "Haftanın ürünleri",
+  "baslik": "Geçen haftanın ürünleri",
+  "alt": "Süresi bitti, otomatik kaldırıldı",
+  "renk": "#1a114d",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "balkupu-kup-seker-1-kg",
+    "fiyat": 1506.96,
+    "limit": 0
+   },
+   {
+    "urunId": "black-burn-enerji-icecegi-1-lt",
+    "fiyat": 565.11,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-11-30T06:00",
+  "bit": "2026-12-06T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 344,
+  "tiklama": 42,
+  "siparis": 20,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Bitti"
+ },
+ {
+  "id": "ins-yilbasi",
+  "tur": "haftalik",
+  "bolum": "Haftanın ürünleri",
+  "baslik": "Yılbaşı hazırlığı",
+  "alt": "Gelecek hafta yayına girer",
+  "renk": "#d6304a",
+  "gruplar": [
+   "g-altin"
+  ],
+  "urunler": [
+   {
+    "urunId": "nescafe-2-si-1-arada-kahve-10-gr-48-adet",
+    "fiyat": 486.51,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-14T06:00",
+  "bit": "2026-12-20T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 220,
+  "tiklama": 70,
+  "siparis": 19,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Planlandı"
+ },
+ {
+  "id": "ins-ozel-1042",
+  "tur": "haftalik",
+  "bolum": "Haftanın ürünleri",
+  "baslik": "Yıldız Gıda'ya özel",
+  "alt": "Yalnız bu müşteriye bu hafta",
+  "renk": "#0e7490",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "jacobs-3u-1-arada-kahve-yumusak-icim-18-gr-40-adet",
+    "fiyat": 420.65,
+    "limit": 0
+   },
+   {
+    "urunId": "domestos-wc-blok-5li-guc-cam-ferahligi-50-g",
+    "fiyat": 77.14,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-13T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [
+   "c1"
+  ],
+  "goruntulenme": 434,
+  "tiklama": 79,
+  "siparis": 24,
+  "olusturan": "Ayşe Kaya",
+  "taslak": false,
+  "durum": "Yayında"
+ },
+ {
+  "id": "ins-taslak",
+  "tur": "gunluk",
+  "bolum": "Bugünün fırsatları",
+  "baslik": "Hafta sonu fırsatları (taslak)",
+  "alt": "Cumartesi yayına alınacak",
+  "renk": "#a35f00",
+  "gruplar": [],
+  "urunler": [
+   {
+    "urunId": "florex-cop-poseti-jumbo-orta-boy-80-x-110-400-gr-10-adet",
+    "fiyat": 1001,
+    "limit": 0
+   }
+  ],
+  "bas": "2026-12-07T06:00",
+  "bit": "2026-12-07T23:59",
+  "otomatikKaldir": true,
+  "gorsel": "",
+  "whatsapp": true,
+  "musteriler": [],
+  "goruntulenme": 0,
+  "tiklama": 0,
+  "siparis": 0,
+  "olusturan": "Ayşe Kaya",
+  "taslak": true,
+  "durum": "Taslak"
+ }
+]
